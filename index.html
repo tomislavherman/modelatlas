@@ -1334,7 +1334,9 @@ const D=[
 {n:"Ternary Bonsai 2.5 27B",k:["text:code","text:chat"],d:"24 Nov 2026",x:"Ternary-weight build of Qwen3.8 27B for local coding agents, 5.9 GB on disk: 75.6 on SWE-bench Verified where Bonsai 2 27B scored 60.8, and 90.5 on AppWorld against 51.2",u:"https://prismml.com/news/bonsai-2-5-27b",o:{l:"Apache 2.0",h:"https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-mlx-2bit"}}]},
 {c:"Oracle",r:"US",f:"1977",n:"NYSE",u:"https://www.oracle.com/artificial-intelligence/media-models/",m:[
 {n:"Oracle AI Video Generation",k:["video"],d:"announced 27 Oct 2026, beta by application",x:"First of Oracle's own media foundation models, trained from scratch on rights-cleared data on OCI; text-to-video from English prompts for production pipelines",u:"https://www.oracle.com/artificial-intelligence/media-models/"},
-{n:"Oracle AI Image Generation / Oracle AI Image Editing",k:["image"],d:"announced 27 Oct 2026, beta by application",x:"Sibling image pair in the same OCI family: one generates from an English prompt, the other replaces or modifies elements of an existing image on instruction",u:"https://www.oracle.com/artificial-intelligence/media-models/"}]}
+{n:"Oracle AI Image Generation / Oracle AI Image Editing",k:["image"],d:"announced 27 Oct 2026, beta by application",x:"Sibling image pair in the same OCI family: one generates from an English prompt, the other replaces or modifies elements of an existing image on instruction",u:"https://www.oracle.com/artificial-intelligence/media-models/"}]},
+{c:"RadixArk",r:"US",f:"2025",n:"independent",u:"https://www.radixark.com",m:[
+{n:"DaisyRose-27B",k:["text:code","text:chat"],d:"18 Nov 2026",x:"RadixArk's first model: Qwen3.8-27B post-trained by reinforcement learning alone, no supervised stage, taking Terminal-Bench 4.1 pass@1 from 5.6% to 12.0% in 18 days",u:"https://www.radixark.com/blog/daisyrose-27b",o:{l:"Apache 2.0",h:"https://huggingface.co/RadixArk/DaisyRose-27B",q:16,p:27}}]}
 ];
 
 // Every change the atlas has recorded: a model released, a model announced
@@ -1350,6 +1352,7 @@ const D=[
 // Retirement; `n` names the version that changed, and `k`, `x` and `u` are
 // that model's tags, detail and link as they read at the time.
 const H=[
+{t:"added",y:"2026-11-18",f:"2026-11-29",c:"RadixArk",n:"DaisyRose-27B",k:["text:code","text:chat"],x:"RadixArk's first model: Qwen3.8-27B post-trained by reinforcement learning alone, no supervised stage, taking Terminal-Bench 4.1 pass@1 from 5.6% to 12.0% in 18 days",u:"https://www.radixark.com/blog/daisyrose-27b"},
 {t:"announced",y:"2026-11-25",f:"2026-11-28",c:"NIO",n:"NIO WorldModel 3.0",k:["world","robotics"],x:"Driving world model whose 4D tubelet spatiotemporal encoding cuts onboard attention compute 36-fold; trained by RL closed loops in both observation and latent space",u:"https://www.nio.com/news/20261125001"},
 {t:"added",y:"2026-11-23",f:"2026-11-28",c:"Alibaba",n:"Qwen-Audio-3.1-ASR-Flash-Message",k:["audio:speech"],x:"Speech recognition for voice messages and voice input: uses preceding transcripts and business context, takes P0/P1 hotwords and renders Chinese dialects as Mandarin",u:"https://www.alibabacloud.com/help/en/model-studio/qwen-audio-3-1-asr-flash-message"},
 {t:"announced",y:"2026-10-27",f:"2026-11-28",c:"Oracle",n:"Oracle AI Video Generation",k:["video"],x:"First of Oracle's own media foundation models, trained from scratch on rights-cleared data on OCI; text-to-video from English prompts for production pipelines",u:"https://www.oracle.com/artificial-intelligence/media-models/"},
@@ -2512,7 +2515,7 @@ $("views").innerHTML=VIEWS.map(([v,l])=>`<button role="tab" data-v="${v}">${l}</
 $("filters").innerHTML=CATS.map(([v,l])=>`<button data-f="${v}">${icon(v)}${l}</button>`).join("");
 // The compile stamp lives in the footer; check.js reads this literal and
 // fails if it disagrees with NOW, so bump the two together.
-$("foot").innerHTML="Compiled 28 Nov 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
+$("foot").innerHTML="Compiled 29 Nov 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
 
 // Both views carry `k`, so one category test serves them both.
 function matchCat(m){return filt==="all"||m.k.some(t=>t===filt||t.startsWith(filt+":"))}
