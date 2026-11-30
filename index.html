@@ -1363,6 +1363,7 @@ const D=[
 // Retirement; `n` names the version that changed, and `k`, `x` and `u` are
 // that model's tags, detail and link as they read at the time.
 const H=[
+{t:"retired",y:"2026-09-30",f:"2026-11-30",c:"Anthropic",n:"Claude Sonnet 4.5",k:["text:chat","text:code"],x:"The 4.5 generation's mid tier and the long-serving default for coding agents; Sonnet 5.5 is the recommended replacement",u:"https://platform.claude.com/docs/en/about-claude/model-deprecations"},
 {t:"added",y:"2026-11-10",f:"2026-11-29",c:"NVIDIA",n:"Alpamayo 2 Edge",k:["robotics"],x:"In-vehicle VLA distilled from Alpamayo 2 Super for DRIVE AGX Thor: it reasons only when the scene needs it, emitting NOMINAL tokens otherwise, at 160-190 ms",u:"https://developer.nvidia.com/blog/running-av-reasoning-models-within-onboard-compute-and-latency-limits/"},
 {t:"added",y:"2026-08-04",f:"2026-11-29",c:"NVIDIA",n:"Alpamayo 2 Super",k:["robotics"],x:"Cloud teacher model on Cosmos 3 Super Reasoner, reasoning over front, side and rear cameras at once; first on LingoQA, and it autolabels raw driving clips",u:"https://blogs.nvidia.com/blog/alpamayo-2-super-open-model-now-available"},
 {t:"added",y:"2026-03-16",f:"2026-11-29",c:"NVIDIA",n:"Alpamayo 1.5",k:["robotics"],x:"Adds navigation guidance and natural-language prompt conditioning to the driving VLA, on a Cosmos Reason 2 backbone, with a flexible camera count",u:"https://nvidianews.nvidia.com/news/nvidia-expands-open-model-families-to-power-the-next-wave-of-agentic-physical-and-healthcare-ai"},
@@ -2536,7 +2537,7 @@ $("views").innerHTML=VIEWS.map(([v,l])=>`<button role="tab" data-v="${v}">${l}</
 $("filters").innerHTML=CATS.map(([v,l])=>`<button data-f="${v}">${icon(v)}${l}</button>`).join("");
 // The compile stamp lives in the footer; check.js reads this literal and
 // fails if it disagrees with NOW, so bump the two together.
-$("foot").innerHTML="Compiled 29 Nov 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
+$("foot").innerHTML="Compiled 30 Nov 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
 
 // Both views carry `k`, so one category test serves them both.
 function matchCat(m){return filt==="all"||m.k.some(t=>t===filt||t.startsWith(filt+":"))}
