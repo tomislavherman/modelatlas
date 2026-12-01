@@ -212,7 +212,7 @@ later. The Hugging Face API is a dated index per organisation, so read it the
 same way as a newsroom, one call per organisation:
 
 ```sh
-for a in openai google microsoft facebook meta-models apodex ibm-granite nvidia baidu \
+for a in openai google microsoft facebook meta-models apodex ibm-granite nvidia baidu Amazon-FMR \
   black-forest-labs briaai Cactus-Compute Alibaba-DAMO-Academy Wan-AI kandinskylab ai-sage Lightricks mistralai \
   allenai MiniMaxAI Motif-Technologies Qwen OpenMOSS-Team tencent sensenova ByteDance-Seed zai-org inclusionAI Edge0 \
   stepfun-ai internlm deepseek-ai moonshotai IFM inception42 NoizAI CohereLabs Aleph-Alpha openbmb \
