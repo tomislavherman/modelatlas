@@ -154,6 +154,7 @@ they make is in scope.
 - https://giga.chat/blog
 - https://www.radixark.com/blog
 - https://www.llamaindex.ai/research
+- https://loyal.ai/ship
 
 Then read the API changelogs. A point release such as Gemini Omni 1.1 Flash
 gets a developer-blog post and a changelog line, not a headline, and the
