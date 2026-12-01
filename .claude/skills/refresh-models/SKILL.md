@@ -162,7 +162,7 @@ changelog names the exact model ID with the exact date:
 - https://aistudio.google.com/docs/changelog and https://developers.googleblog.com/
 - https://platform.claude.com/docs/en/release-notes/overview
 - https://developers.openai.com/api/docs/changelog
-- https://docs.x.ai/developers/release-notes
+- https://docs.grok.com/developers/release-notes
 - https://docs.z.ai/release-notes/new-released
 - https://platform.vidu.com/docs/api-reference/updates
 - https://www.alibabacloud.com/help/en/model-studio/newly-released-models

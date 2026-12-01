@@ -238,6 +238,8 @@ const D=[
 {n:"DALL·E",k:["image"],d:"5 Jan 2021, retired 2025",x:"The first text-to-image model OpenAI shipped"},
 {n:"DALL·E 3",k:["image"],d:"20 Sep 2023, retired 2025",x:"Superseded by GPT Image",u:"https://openai.com/dall-e-3"},
 {n:"GPT Image 1",k:["image"],d:"Mar 2025, removed 23 Oct 2026",x:"Native text rendering and prompt-driven editing; the mini and 1.5 tiers are being removed alongside it, with GPT Image 2 as the migration target"},
+{n:"GPT Image 1 mini",k:["image"],d:"6 Oct 2025, shut down 1 Dec 2026",x:"Cheaper small tier beside GPT Image 1, priced about 80% below it; shipped quietly on the DevDay announcements page rather than in the keynote",u:"https://developers.openai.com/api/docs/models/gpt-image-1-mini"},
+{n:"GPT Image 1.5",k:["image"],d:"16 Dec 2025, shut down 1 Dec 2026",x:"Editing-focused successor to GPT Image 1: holds surrounding detail through an edit and renders dense, small text more accurately, at lower image token prices",u:"https://community.openai.com/t/gpt-image-1-5-rolling-out-in-the-api-and-chatgpt/1369443"},
 {n:"GPT Image 2",k:["image"],d:"21 Apr 2026, removed from the API 10 Feb 2027",x:"The tier the whole first generation was migrated onto"},
 {n:"GPT Image 2.5 Flare / GPT Image 2.5 Sunburst",k:["image"],d:"8 Sep 2026",x:"Lands in ChatGPT as Images 2.5 with two API tiers beside it, Flare as the default at half the latency of GPT Image 2 and Sunburst for edit-heavy production work",u:"https://openai.com/index/introducing-chatgpt-images-2-5/"},
 {n:"GPT Image 2.6 Flare / GPT Image 2.6 Sunburst",k:["image"],d:"4 Nov 2026",x:"Lands in ChatGPT as Images 2.6 with 50% faster generation and animated GIF output; Flare returns an image in about six seconds, Sunburst holds edits consistent",u:"https://community.openai.com/t/images-upgraded-introducing-chatgpt-images-2-6/1412901"},
@@ -1325,7 +1327,7 @@ const D=[
 {c:"Deep Principle",r:"CN",f:"2024",n:"independent",u:"https://www.deepprinciple.com",m:[
 {n:"Hydrogen-1.0",k:["text:chat"],d:"2 Nov 2026",x:"Scientific reasoning post-trained from GLM-5.3 for chemistry, materials and life sciences: 753B mixture of experts on a 1M-token context, 38.3% on FrontierScience-Research",u:"https://blog.deepprinciple.com/introducing-hydrogen-1-0/",o:{l:"MIT",h:"https://huggingface.co/deep-principle/Hydrogen-1.0",q:16,p:753}}]},
 {c:"Huawei Cloud",r:"CN",f:"2017",n:"Huawei",u:"https://www.huaweicloud.com",m:[
-{n:"CloudRobo-WM1.2",k:["robotics","world"],d:"16 Nov 2026",x:"Ascend-native embodied world model with a DualAct head: the world backbone predicts actions and an action expert emits them, trained on 27.5k hours over 33 robot bodies",u:"https://www.huaweicloud.com/about/live/261116.html",o:{}},
+{n:"CloudRobo-WM1.2",k:["robotics","world"],d:"16 Nov 2026 → open weights 30 Nov 2026",x:"Ascend-native embodied world model with a DualAct head: the world backbone predicts actions and an action expert emits them, trained on 27.5k hours over 33 robot bodies",u:"https://www.huaweicloud.com/about/live/261116.html",o:{}},
 {n:"CloudRobo-WM-7B-Preview",k:["robotics","world"],d:"13 Nov 2026",x:"Post-train of CloudRobo-WM1.2 on RoboTwin 2.0 Clean data: 7B multimodal MoT over a Wan2.2 video backbone, with a flow-matching branch emitting dual-arm actions",u:"https://support.huaweicloud.com/usermanual-cloudrobo/cloudrobo_02_0132.html"}]},
 {c:"Light Origins",r:"CN",f:"unknown",n:"independent",u:"https://www.lightorigins.com",m:[
 {n:"LightNav-0",k:["robotics"],d:"Aug 2026",x:"Generalist embodied navigation over Qwen3-VL: dual-channel pointing carries spatial intent and an RVQ action tokenizer turns it into waypoints, with no task-specific heads",u:"https://huggingface.co/LightOriginsHQ/LightNav-0",o:{l:"Apache 2.0",h:"https://huggingface.co/LightOriginsHQ/LightNav-0",q:16,p:4.8}},
@@ -1375,6 +1377,12 @@ const D=[
 // Retirement; `n` names the version that changed, and `k`, `x` and `u` are
 // that model's tags, detail and link as they read at the time.
 const H=[
+{t:"retired",y:"2026-12",f:"2026-12-01",c:"Google DeepMind",n:"Gemini 2.5 Pro",k:["text:chat","text:code"],x:"Reasoning tier of the 2.5 generation, with a thinking budget the caller sets; no longer selectable in AI Studio, and its requests route to Gemini 3.8 Flash",u:"https://aistudio.google.com/docs/deprecations"},
+{t:"retired",y:"2026-12",f:"2026-12-01",c:"Google DeepMind",n:"Gemini 2.5 Flash",k:["text:chat","text:code"],x:"Fast tier of the 2.5 generation, released the same day as 2.5 Pro; no longer selectable in AI Studio, and its requests route to Gemini 3.5 Flash-Lite",u:"https://aistudio.google.com/docs/deprecations"},
+{t:"retired",y:"2026-06-02",f:"2026-12-01",c:"OpenAI",n:"GPT Image 1.5",k:["image"],x:"Editing-focused successor to GPT Image 1: holds surrounding detail through an edit and renders dense, small text more accurately, at lower image token prices",u:"https://community.openai.com/t/gpt-image-1-5-rolling-out-in-the-api-and-chatgpt/1369443"},
+{t:"added",y:"2025-12-16",f:"2026-12-01",c:"OpenAI",n:"GPT Image 1.5",k:["image"],x:"Editing-focused successor to GPT Image 1: holds surrounding detail through an edit and renders dense, small text more accurately, at lower image token prices",u:"https://community.openai.com/t/gpt-image-1-5-rolling-out-in-the-api-and-chatgpt/1369443"},
+{t:"retired",y:"2026-06-02",f:"2026-12-01",c:"OpenAI",n:"GPT Image 1 mini",k:["image"],x:"Cheaper small tier beside GPT Image 1, priced about 80% below it; shipped quietly on the DevDay announcements page rather than in the keynote",u:"https://developers.openai.com/api/docs/models/gpt-image-1-mini"},
+{t:"added",y:"2025-10-06",f:"2026-12-01",c:"OpenAI",n:"GPT Image 1 mini",k:["image"],x:"Cheaper small tier beside GPT Image 1, priced about 80% below it; shipped quietly on the DevDay announcements page rather than in the keynote",u:"https://developers.openai.com/api/docs/models/gpt-image-1-mini"},
 {t:"added",y:"2026-11-30",f:"2026-11-30",c:"Ai2",n:"Olmicro",k:["text:chat"],x:"Five fully open base models, 275M to 2.7B: four Gated DeltaNet layers per attention layer, no positional encodings, and 1,707 training checkpoints beside the weights",u:"https://allenai.org/blog/olmicro"},
 {t:"added",y:"2026-11-30",f:"2026-11-30",c:"Reflection AI",n:"Iris Cyber Probe",k:["text:chat"],x:"350K-parameter activation monitor for Beam, running inside vLLM and SGLang; chunk-level training localises the harmful step rather than flagging a whole session",u:"https://reflection.ai/blog/iris-cyber-probe"},
 {t:"added",y:"2026-11-30",f:"2026-11-30",c:"Mistral AI",n:"Mistral Multimodal Embed",k:["text:embed"],x:"Embeds images, video clips and multilingual text into one shared space, reading images at native resolution and aspect ratio with no fixed limit on text length",u:"https://mistral.ai/news/mistral-multimodal-embed"},
@@ -2359,7 +2367,7 @@ const MON={jan:1,feb:2,mar:3,apr:4,may:5,jun:6,jul:7,aug:8,sep:9,oct:10,nov:11,d
 // "wind-down Jul 2026"). Those are not releases, so the clause is dropped
 // before any date is read out of the line, for both the sort and the badge.
 const RETIRED=/\b(?:retired?|EOL|wind-?down|closed|ends?|discontinued|shut down|removed?|removal)\b[^,]*/gi;
-const NOW=2026*12+11;  // November 2026, the compile date in the header
+const NOW=2026*12+12;  // December 2026, the compile date in the header
 // Every release date a line names, as year*12+month, oldest first, with the
 // day kept beside it for ordering. x is how precisely the date was written:
 // 2 a day ("22 Sep 2026"), 1 a month ("Sep 2026"), 0 a bare year or a span
@@ -2561,7 +2569,7 @@ $("views").innerHTML=VIEWS.map(([v,l])=>`<button role="tab" data-v="${v}">${l}</
 $("filters").innerHTML=CATS.map(([v,l])=>`<button data-f="${v}">${icon(v)}${l}</button>`).join("");
 // The compile stamp lives in the footer; check.js reads this literal and
 // fails if it disagrees with NOW, so bump the two together.
-$("foot").innerHTML="Compiled 30 Nov 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
+$("foot").innerHTML="Compiled 1 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
 
 // Both views carry `k`, so one category test serves them both.
 function matchCat(m){return filt==="all"||m.k.some(t=>t===filt||t.startsWith(filt+":"))}
