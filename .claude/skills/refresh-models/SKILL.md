@@ -70,6 +70,7 @@ they make is in scope.
 - https://ernie.baidu.com/blog
 - https://forum.moonshot.ai/c/announcement/5
 - https://seed.bytedance.com/en/blog_list/visual
+- https://seed.bytedance.com/en/blog_list/audio
 - https://www.minimax.io/blog
 - https://www.ant-ling.com/en/
 - https://developer.ant-ling.com/en/blogs
