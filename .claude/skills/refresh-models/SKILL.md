@@ -64,7 +64,7 @@ they make is in scope.
 - https://community.openai.com/c/announcements
 - https://deepmind.google/blog/
 - https://research.meta.ai/blog
-- https://x.ai/news
+- https://grok.com/news
 - https://api-docs.deepseek.com/updates
 - https://qwen.ai/blog
 - https://ernie.baidu.com/blog
