@@ -143,7 +143,7 @@ they make is in scope.
 - https://www.nio.com/news
 - https://www.sarvam.ai/blogs
 - https://chariot.in/news
-- https://hindsight.vectorize.io/blog
+- https://hindsight.ai/oss/blog
 - https://www.deepl.com/en/press-release
 - https://www.mindlab.im/updates
 - https://www.zyphra.com/our-work
