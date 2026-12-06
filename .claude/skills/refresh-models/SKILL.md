@@ -90,11 +90,11 @@ they make is in scope.
 - https://thinkingmachines.ai/news
 - https://celeris.ai/blog
 - https://boson.ai/blog
-- https://www.inceptionlabs.ai/blog
+- https://www.inceptionlabs.ai/research
 - https://aws.amazon.com/about-aws/whats-new/recent/feed/
 - https://cohere.com/blog
 - https://research.ibm.com/blog
-- https://allenai.org/blog
+- https://allenai.org/research
 - https://aleph-alpha.com/en/blog/
 - https://openeurollm.eu/blog
 - https://neura-robotics.com/news/
@@ -116,7 +116,7 @@ they make is in scope.
 - https://sand.ai/research
 - https://gradium.ai/blog
 - https://fish.audio/blog
-- https://www.rime.ai/blog
+- https://www.rime.ai/resources
 - https://edge0.ai/blog
 - https://blog.voyageai.com/
 - https://jina.ai/news
