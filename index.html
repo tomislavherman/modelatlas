@@ -1239,7 +1239,7 @@ const D=[
 {n:"VideoGen Model 1",k:["video","audio:sfx"],d:"announced 20 Oct 2026, limited private-partner rollout",x:"Plans the screenplay, dialogue and shots, then generates up to ten minutes of multi-shot video; joint audio-video attention models sound with the picture",u:"https://videogen.io/model-1"}]},
 {c:"Recursive",r:"US",f:"unknown",n:"independent",u:"https://recursive.com",m:[
 {n:"Flint",k:["text:code"],d:"21 Oct 2026",x:"40B mixture of experts with 2.5B active for agentic coding on a laptop; Recursive credits its automated research system with nearly every step of the design",u:"https://recursive.com/updates/introducing-recursive-flint",o:{l:"Apache 2.0",h:"https://huggingface.co/RecursiveSI/flint",q:16,p:40}},
-{n:"Flint 1.1",k:["text:code"],d:"Dec 2026",x:"Update to Flint at the same 40B with 2.5B active: better agentic coding and tool use at 64.5% on Terminal-Bench 2.1, and it holds accuracy under 4-bit quantization",u:"https://huggingface.co/RecursiveSI/flint-v1.1",o:{l:"Apache 2.0",h:"https://huggingface.co/RecursiveSI/flint-v1.1",q:16,p:40}}]},
+{n:"Flint 1.1",k:["text:code"],d:"2 Dec 2026",x:"Update to Flint at the same 40B with 2.5B active: better agentic coding and tool use at 64.5% on Terminal-Bench 2.1, and it holds accuracy under 4-bit quantization",u:"https://huggingface.co/RecursiveSI/flint-v1.1",o:{l:"Apache 2.0",h:"https://huggingface.co/RecursiveSI/flint-v1.1",q:16,p:40}}]},
 {c:"Canva",r:"AU",f:"2013",n:"independent",u:"https://www.canva.com",m:[
 {n:"Canva Craft",k:["image"],d:"22 Oct 2026",x:"Canva's first in-house image model, in two stages: a planner fixes layout, scale, hierarchy and text, then a renderer draws it at up to 2K across 30 aspect ratios",u:"https://www.canva.com/newsroom/news/canva-craft/"},
 {n:"Canva Brush",k:["text:chat","text:code"],d:"29 Oct 2026",x:"Edits existing designs instead of generating them: an agentic loop writes and runs code, then inspects the page; 69% faster per edit than Canva's previous design agent",u:"https://www.canva.com/newsroom/news/canva-brush/"}]},
@@ -1284,6 +1284,9 @@ const D=[
 {n:"Echo-1",k:["world"],d:"15 Dec 2025",x:"Text prompt or image into a 3D-consistent scene with geometry and appearance at metric scale, explorable in real time, with segmentation and text-driven object edits",u:"https://spaitial.ai/blog/echo-release"},
 {n:"Echo-2",k:["world"],d:"28 Apr 2026",x:"Turns a single photo or panorama into an explorable 3D world, physically grounded so the generated geometry holds as a space rather than a view"},
 {n:"Echo-3",k:["world"],d:"27 Oct 2026",x:"Treats reconstruction as conditional generation: a short phone video becomes a metric-scale 3D world as Gaussian splats, point clouds or meshes, filling in what was missed",u:"https://spaitial.ai/blog/echo-3-release"}]},
+{c:"Clerwell",r:"IN",f:"unknown",n:"independent",u:"https://clerwell.com",m:[
+{n:"Clerra Small / Clerra Medium",k:["text:chat"],d:"announced 4 Dec 2026, model preview by waitlist",x:"Clerwell’s first models, 4.8B and 28B: image input, tool and computer use, 1M context, trained for agents that act unprompted; both run inside the company’s own products first",u:"https://clerwell.com/products/clerra",o:{l:"undecided"}},
+{n:"Clerra Large",k:["text:chat"],d:"announced 4 Dec 2026, in training",x:"121B top tier of the Clerra family, still in training when the line was announced",u:"https://clerwell.com/products/clerra",o:{l:"undecided"}}]},
 {c:"Chariot",r:"IN",f:"2021",n:"independent",u:"https://chariot.in",m:[
  {n:"Chariot-1-ASR Realtime",k:["audio:speech"],d:"22 Oct 2026",x:"Streaming speech recognition for 10 Indian languages and Indian English, scored by Chariot below every batch model it tested, which hear the whole recording before writing",u:"https://chariot.in/news/introducing-chariot-1-asr-realtime/"},
  {n:"Chariot-1-TTS-Multilingual",k:["audio:speech"],d:"12 Nov 2026",x:"Text to speech in 11 Indic languages and English with 50+ voices and instant voice cloning; switches language mid-sentence and reads prices, dates and abbreviations from context",u:"https://chariot.in/news/introducing-chariot-1-tts-multilingual/"},
@@ -1431,6 +1434,8 @@ const D=[
 // Retirement; `n` names the version that changed, and `k`, `x` and `u` are
 // that model's tags, detail and link as they read at the time.
 const H=[
+{t:"announced",y:"2026-12-04",f:"2026-12-06",c:"Clerwell",n:"Clerra Small / Clerra Medium",k:["text:chat"],x:"Clerwell’s first models, 4.8B and 28B: image input, tool and computer use, 1M context, trained for agents that act unprompted; both run inside the company’s own products first",u:"https://clerwell.com/products/clerra"},
+{t:"announced",y:"2026-12-04",f:"2026-12-06",c:"Clerwell",n:"Clerra Large",k:["text:chat"],x:"121B top tier of the Clerra family, still in training when the line was announced",u:"https://clerwell.com/products/clerra"},
 {t:"added",y:"2026-12-01",f:"2026-12-05",c:"InfiX",n:"InfiX-V1",k:["text:chat"],x:"209B mixture-of-experts with 14B active, grown in four stages from a smaller model rather than trained at full size to cut pre-training compute",u:"https://infix.io/model"},
 {t:"announced",y:"2026-12-03",f:"2026-12-05",c:"Mistral AI",n:"Mistral Crash Dynamics",k:["world"],x:"First of Mistral's physics models: predicts a vehicle's frontal-crash deformation and stress every 5ms from a mesh and impact speed, in seconds rather than HPC hours",u:"https://mistral.ai/news/mistral-crash-dynamics/"},
 {t:"added",y:"2025-12",f:"2026-12-05",c:"Kyutai",n:"Pocket TTS",k:["audio:speech"],x:"Multilingual text-to-speech of about 100M parameters, one checkpoint per language, small enough to run on a CPU faster than real time, with a catalogue of voice embeddings",u:"https://huggingface.co/kyutai/pocket-tts"},
@@ -2681,7 +2686,7 @@ $("views").innerHTML=VIEWS.map(([v,l])=>`<button role="tab" data-v="${v}">${l}</
 $("filters").innerHTML=CATS.map(([v,l])=>`<button data-f="${v}">${icon(v)}${l}</button>`).join("");
 // The compile stamp lives in the footer; check.js reads this literal and
 // fails if it disagrees with NOW, so bump the two together.
-$("foot").innerHTML="Compiled 5 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
+$("foot").innerHTML="Compiled 6 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
 
 // Both views carry `k`, so one category test serves them both.
 function matchCat(m){return filt==="all"||m.k.some(t=>t===filt||t.startsWith(filt+":"))}
