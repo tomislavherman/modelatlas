@@ -799,6 +799,7 @@ const D=[
 {n:"MiniMax Internal Model (MIM)",k:["text:chat"],d:"announced 20 Nov 2026, access by application",x:"Internal cryptanalysis model: it broke collision resistance on NIST candidates Waterfall-256 and Blender-256 and solved 55 previously unsolved McEliece challenge instances",u:"https://www.minimax.io/blog/practical-cryptanalysis-with-minimaxs-latest-internal-model"}]},
 {c:"Alibaba",r:"CN",f:"1999",n:"NYSE / HKEX",u:"https://www.alibabacloud.com",m:[
 {n:"Wan (Wanxiang)",k:["video"],d:"Feb 2025 → Jul 2025",x:"Wan 2.2 is the last open-weights release in the line",u:"https://wan.video",o:{l:"Apache 2.0",h:"https://huggingface.co/Wan-AI/Wan2.2-T2V-A14B",p:[5,27]}},
+{n:"Wan 2.6",k:["video"],d:"16 Dec 2025",x:"Reference-to-video: a character reference clip in, new scenes with that character's look and voice out, beside upgraded text- and image-to-video running to 15 seconds",u:"https://www.alibabacloud.com/blog/alibaba-unveils-wan2-6-series-enabling-everyone-to-star-in-videos_602742"},
 {n:"Wan 2.7",k:["video"],d:"3 Apr 2026",x:"Text, image and reference-to-video plus prompt-driven video editing, taking up to five mixed image and video references to hold characters, props and scenes steady",u:"https://www.alibabacloud.com/help/en/model-studio/wan2-7-t2v"},
 {n:"Wan 2.7 Image / Wan 2.7 Image Pro",k:["image"],d:"1 Apr 2026",x:"Generation and editing in one model, with up to nine reference images and a colour-palette control taking hex codes and proportions; Pro outputs 4K",u:"https://www.alibabacloud.com/blog/alibaba-unveils-wan2-7-redefining-personalized-and-precision-image-creation_602995"},
 {n:"Wan 3.0",k:["video","audio:sfx"],d:"6 Aug 2026",x:"30-second 1080p clips with audio in one pass, prompted from documents, slides or web pages; the first Wan flagship with closed weights",u:"https://wan.video"},
@@ -1442,6 +1443,7 @@ const D=[
 // Retirement; `n` names the version that changed, and `k`, `x` and `u` are
 // that model's tags, detail and link as they read at the time.
 const H=[
+{t:"retired",y:"2026-11-09",f:"2026-12-07",c:"Tencent",n:"Hy4 preview",k:["text:chat","text:code"],x:"The Hy4 rename opens the line up at 770B with 49B active and a 1M-token context under Apache 2.0",u:"https://github.com/Tencent-Hunyuan/Hy4-preview"},
 {t:"added",y:"2026-12",f:"2026-12-06",c:"Institute of Foundation Models",n:"K2-Horizon Uno-Plus",k:["text:chat"],x:"Speculative-decoding adapters for all five K2-Horizon sizes: a block-diffusion LoRA drafts a token block in one pass and the frozen base verifies it, up to 1.68x faster",u:"https://huggingface.co/IFM/K2-Horizon-375B-A23B-Uno-Plus"},
 {t:"added",y:"2026-09",f:"2026-12-06",c:"inclusionAI",n:"Ming-3.0-audio-flash / Ming-3.0-audio-tiny",k:["audio:speech","text:chat"],x:"Native audio-language MoE: audio and text in, text or synthesised speech out, for recognition, spoken question answering and audio reasoning; 126B total, 6.5B active",u:"https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"},
 {t:"added",y:"2026-09",f:"2026-12-06",c:"inclusionAI",n:"Ming-3.0-tts-0.5B / Ming-3.0-tts-tiny",k:["audio:speech"],x:"Multilingual speech synthesis with zero-shot voice cloning, voice design from a natural-language description and 14 inline tags for breath, laughter and hesitation",u:"https://huggingface.co/inclusionAI/Ming-3.0-tts-tiny"},
@@ -2701,7 +2703,7 @@ $("views").innerHTML=VIEWS.map(([v,l])=>`<button role="tab" data-v="${v}">${l}</
 $("filters").innerHTML=CATS.map(([v,l])=>`<button data-f="${v}">${icon(v)}${l}</button>`).join("");
 // The compile stamp lives in the footer; check.js reads this literal and
 // fails if it disagrees with NOW, so bump the two together.
-$("foot").innerHTML="Compiled 6 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
+$("foot").innerHTML="Compiled 7 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
 
 // Both views carry `k`, so one category test serves them both.
 function matchCat(m){return filt==="all"||m.k.some(t=>t===filt||t.startsWith(filt+":"))}
