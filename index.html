@@ -1288,7 +1288,8 @@ const D=[
 {c:"SpAItial",r:"UK",f:"2024",n:"independent",u:"https://spaitial.ai",m:[
 {n:"Echo-1",k:["world"],d:"15 Dec 2025",x:"Text prompt or image into a 3D-consistent scene with geometry and appearance at metric scale, explorable in real time, with segmentation and text-driven object edits",u:"https://spaitial.ai/blog/echo-release"},
 {n:"Echo-2",k:["world"],d:"28 Apr 2026",x:"Turns a single photo or panorama into an explorable 3D world, physically grounded so the generated geometry holds as a space rather than a view"},
-{n:"Echo-3",k:["world"],d:"27 Oct 2026",x:"Treats reconstruction as conditional generation: a short phone video becomes a metric-scale 3D world as Gaussian splats, point clouds or meshes, filling in what was missed",u:"https://spaitial.ai/blog/echo-3-release"}]},
+{n:"Echo-3",k:["world"],d:"27 Oct 2026",x:"Treats reconstruction as conditional generation: a short phone video becomes a metric-scale 3D world as Gaussian splats, point clouds or meshes, filling in what was missed",u:"https://spaitial.ai/blog/echo-3-release"},
+{n:"Echo-3 Mesh",k:["world"],d:"1 Dec 2026",x:"Mesh tier beside Echo-3: an iPhone scan, or a finished Echo-3 scan, becomes a watertight UV-mapped textured triangle mesh at metric scale, as GLB, FBX, USDZ or OBJ",u:"https://spaitial.ai/blog/echo-3-mesh-release"}]},
 {c:"Clerwell",r:"IN",f:"unknown",n:"independent",u:"https://clerwell.com",m:[
 {n:"Clerra Small / Clerra Medium",k:["text:chat"],d:"announced 4 Dec 2026, model preview by waitlist",x:"Clerwell’s first models, 4.8B and 28B: image input, tool and computer use, 1M context, trained for agents that act unprompted; both run inside the company’s own products first",u:"https://clerwell.com/products/clerra",o:{l:"undecided"}},
 {n:"Clerra Large",k:["text:chat"],d:"announced 4 Dec 2026, in training",x:"121B top tier of the Clerra family, still in training when the line was announced",u:"https://clerwell.com/products/clerra",o:{l:"undecided"}}]},
@@ -1443,6 +1444,7 @@ const D=[
 // Retirement; `n` names the version that changed, and `k`, `x` and `u` are
 // that model's tags, detail and link as they read at the time.
 const H=[
+{t:"added",y:"2026-12-01",f:"2026-12-07",c:"SpAItial",n:"Echo-3 Mesh",k:["world"],x:"Mesh tier beside Echo-3: an iPhone scan, or a finished Echo-3 scan, becomes a watertight UV-mapped textured triangle mesh at metric scale, as GLB, FBX, USDZ or OBJ",u:"https://spaitial.ai/blog/echo-3-mesh-release"},
 {t:"retired",y:"2026-11-09",f:"2026-12-07",c:"Tencent",n:"Hy4 preview",k:["text:chat","text:code"],x:"The Hy4 rename opens the line up at 770B with 49B active and a 1M-token context under Apache 2.0",u:"https://github.com/Tencent-Hunyuan/Hy4-preview"},
 {t:"added",y:"2026-12",f:"2026-12-06",c:"Institute of Foundation Models",n:"K2-Horizon Uno-Plus",k:["text:chat"],x:"Speculative-decoding adapters for all five K2-Horizon sizes: a block-diffusion LoRA drafts a token block in one pass and the frozen base verifies it, up to 1.68x faster",u:"https://huggingface.co/IFM/K2-Horizon-375B-A23B-Uno-Plus"},
 {t:"added",y:"2026-09",f:"2026-12-06",c:"inclusionAI",n:"Ming-3.0-audio-flash / Ming-3.0-audio-tiny",k:["audio:speech","text:chat"],x:"Native audio-language MoE: audio and text in, text or synthesised speech out, for recognition, spoken question answering and audio reasoning; 126B total, 6.5B active",u:"https://huggingface.co/inclusionAI/Ming-3.0-audio-flash"},
