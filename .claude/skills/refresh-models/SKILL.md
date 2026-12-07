@@ -220,7 +220,7 @@ same way as a newsroom, one call per organisation:
 ```sh
 for a in openai google microsoft facebook meta-models apodex ibm-granite nvidia baidu Amazon-FMR \
   black-forest-labs briaai Cactus-Compute Alibaba-DAMO-Academy Wan-AI kandinskylab ai-sage Lightricks mistralai \
-  allenai openeurollm MiniMaxAI Motif-Technologies Qwen FunAudioLLM OpenMOSS-Team tencent sensenova ByteDance-Seed zai-org inclusionAI Edge0 \
+  allenai openeurollm MiniMaxAI Motif-Technologies Qwen FunAudioLLM OpenMOSS-Team tencent GrayShine sensenova ByteDance-Seed zai-org inclusionAI Edge0 \
   stepfun-ai internlm deepseek-ai moonshotai IFM inception42 NoizAI CohereLabs Aleph-Alpha openbmb \
   bosonai Skywork Dexmal gradium apple baselabs LightOriginsHQ PramaLLC poolside \
   Agnes-AI XiaomiRobotics XiaomiMiMo m-a-p skt KRAFTON IndexTeam robbyant reflection LiquidAI Cloudflare perplexity-ai StrandsAgents RekaAI JetBrains jinaai fishaudio ropedia-ai Sqwish RecursiveSI ricursiveAI Nanbeige maya-research Hcompany desert-ant-labs Pika-Labs krea kyutai upstage salesforce-sovereign-intelligence sarvamai soketlabs meituan-longcat MeituanRobotics thinkingmachines pfnet hindsight-ai higurashi-ai LoyalAI runwayml ornith-ai mindlab-research Zyphra Reson8 deep-principle x-square-robot sand-ai amd bharatgenai prism-ml RadixArk llamaindex InfiX-ai; do
