@@ -92,6 +92,7 @@ they make is in scope.
 - https://boson.ai/blog
 - https://www.inceptionlabs.ai/research
 - https://aws.amazon.com/about-aws/whats-new/recent/feed/
+- https://far.amazon/blog/
 - https://cohere.com/blog
 - https://research.ibm.com/blog
 - https://allenai.org/research
@@ -219,7 +220,7 @@ later. The Hugging Face API is a dated index per organisation, so read it the
 same way as a newsroom, one call per organisation:
 
 ```sh
-for a in openai google microsoft facebook meta-models apodex ibm-granite nvidia baidu Amazon-FMR \
+for a in openai google microsoft facebook meta-models apodex ibm-granite nvidia Efficient-Large-Model baidu Amazon-FMR \
   black-forest-labs briaai Cactus-Compute Alibaba-DAMO-Academy Wan-AI kandinskylab ai-sage Lightricks mistralai \
   allenai openeurollm MiniMaxAI Motif-Technologies Qwen FunAudioLLM OpenMOSS-Team tencent GrayShine sensenova ByteDance-Seed zai-org inclusionAI Edge0 \
   stepfun-ai internlm deepseek-ai moonshotai IFM inception42 NoizAI CohereLabs Aleph-Alpha openbmb \
