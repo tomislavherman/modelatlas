@@ -1408,6 +1408,7 @@ const D=[
 {c:"NIO",r:"CN",f:"2014",n:"NYSE / HKEX / SGX",u:"https://www.nio.com",m:[
 {n:"NIO WorldModel 3.0",k:["world","robotics"],d:"announced 25 Nov 2026, rollout expected Dec 2026",x:"Driving world model whose 4D tubelet spatiotemporal encoding cuts onboard attention compute 36-fold; trained by RL closed loops in both observation and latent space",u:"https://www.nio.com/news/20261125001"}]},
 {c:"AMD",r:"US",f:"1969",n:"NASDAQ",u:"https://www.amd.com",m:[
+{n:"FoleyWorld",k:["audio:sfx"],d:"Dec 2026",x:"Streaming video-to-audio: HunyuanVideo-Foley XXL retrained in three causal stages so it keeps a fixed-size cache and generates foley chunk by chunk as the video plays",u:"https://huggingface.co/amd/FoleyWorld",o:{l:"Apache 2.0",h:"https://huggingface.co/amd/FoleyWorld"}},
 {n:"Nitro-P / Nitro-P-1step",k:["image"],d:"20 Nov 2026",x:"VAE-free text-to-image diffusion in pixel space: an E-MMDiT backbone sets structure at patch level and a light U-Net reconstructs it; a one-step distilled build ships with it",u:"https://rocm.blogs.amd.com/artificial-intelligence/nitro-p/README.html",o:{h:"https://huggingface.co/amd/Nitro-P",q:32,p:0.679}}]},
 {c:"KRAFTON",r:"KR",f:"2007",n:"KOSPI",u:"https://krafton.ai",m:[
 {n:"Raon-1 mini",k:["text:chat","text:code"],d:"25 Nov 2026",x:"Korean-first 30B-A4B MoE trained from scratch, 18 of its 25 layers linear attention; six reasoning effort levels, a 262K context, and NVFP4 fits it in 20 GiB",u:"https://huggingface.co/KRAFTON/Raon-1-mini",o:{l:"Apache 2.0",h:"https://huggingface.co/KRAFTON/Raon-1-mini",q:8,p:29}},
@@ -1452,6 +1453,7 @@ const D=[
 // Retirement; `n` names the version that changed, and `k`, `x` and `u` are
 // that model's tags, detail and link as they read at the time.
 const H=[
+{t:"added",y:"2026-12",f:"2026-12-08",c:"AMD",n:"FoleyWorld",k:["audio:sfx"],x:"Streaming video-to-audio: HunyuanVideo-Foley XXL retrained in three causal stages so it keeps a fixed-size cache and generates foley chunk by chunk as the video plays",u:"https://huggingface.co/amd/FoleyWorld"},
 {t:"added",y:"2026-12",f:"2026-12-08",c:"OpenMOSS",n:"ETA0-preview-27B-1204-DFlash2",k:["text:chat"],x:"DFlash2 drafter adapted to the ETA0-preview-27B-1204 target and its NVFP4 build: five draft layers, seven speculative tokens, about 3.2x the output tokens a second on one H200",u:"https://huggingface.co/OpenMOSS-Team/ETA0-preview-27B-1204-DFlash2"},
 {t:"added",y:"2026-12",f:"2026-12-08",c:"Noiz AI",n:"NOIZ V3",k:["audio:speech"],x:"Multilingual text-to-speech with zero-shot voice cloning, covering nine languages including Chinese, English, Japanese, Korean, Spanish and German",u:"https://huggingface.co/NoizAI/noiz-v3"},
 {t:"added",y:"2026-12-07",f:"2026-12-08",c:"Cohere",n:"Cohere Transcribe 2 / Cohere Transcribe 2 Nano",k:["audio:speech"],x:"Open-weight speech recognition in 14 languages at 2B and 450M, with word-level timestamps and verbatim or clean modes; its 4.39% word error rate leads open models",u:"https://cohere.com/blog/transcribe-2"},

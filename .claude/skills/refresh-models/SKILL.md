@@ -143,6 +143,7 @@ they make is in scope.
 - https://worldlabs.ai/blog
 - https://www.agibot.com/news
 - https://x2robot.com/en/blog
+- https://www.engineai.com.cn/about-news.html
 - https://www.lightorigins.com/news
 - https://www.xpeng.com/pressroom
 - https://www.nio.com/news
