@@ -163,6 +163,7 @@ they make is in scope.
 - https://www.llamaindex.ai/blog
 - https://loyal.ai/ship
 - https://infix.io
+- https://subq.ai
 
 Then read the API changelogs. A point release such as Gemini Omni 1.1 Flash
 gets a developer-blog post and a changelog line, not a headline, and the
