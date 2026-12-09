@@ -142,6 +142,7 @@ they make is in scope.
 - https://odyssey.systems/writing
 - https://spaitial.ai/blog
 - https://worldlabs.ai/blog
+- https://www.nianticspatial.com/blog
 - https://www.agibot.com/news
 - https://x2robot.com/en/blog
 - https://www.engineai.com.cn/about-news.html
