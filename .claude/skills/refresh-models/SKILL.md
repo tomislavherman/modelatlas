@@ -228,7 +228,7 @@ same way as a newsroom, one call per organisation:
 
 ```sh
 for a in openai google microsoft facebook meta-models apodex ibm-granite nvidia Efficient-Large-Model baidu Amazon-FMR \
-  black-forest-labs briaai Cactus-Compute Alibaba-DAMO-Academy Wan-AI kandinskylab ai-sage Lightricks mistralai \
+  black-forest-labs briaai Cactus-Compute Alibaba-DAMO-Academy Wan-AI kandinskylab ai-sage Lightricks ideogram-ai mistralai \
   allenai openeurollm MiniMaxAI Motif-Technologies Qwen FunAudioLLM OpenMOSS-Team tencent GrayShine sensenova ByteDance-Seed zai-org inclusionAI Edge0 \
   stepfun-ai internlm deepseek-ai moonshotai IFM inception42 NoizAI CohereLabs Aleph-Alpha openbmb \
   bosonai Skywork Dexmal gradium apple baselabs LightOriginsHQ PramaLLC poolside \
