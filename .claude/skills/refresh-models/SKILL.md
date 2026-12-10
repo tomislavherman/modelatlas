@@ -112,6 +112,7 @@ they make is in scope.
 - https://mistral.ai/news
 - https://developer.nvidia.com/blog/
 - https://blogs.nvidia.com/blog/category/generative-ai/
+- https://research.nvidia.com/labs/nemotron/projects/
 - https://pika.art/blog
 - https://kling.ai/blog
 - https://sand.ai/research
