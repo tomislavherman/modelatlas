@@ -319,7 +319,7 @@ const D=[
 {n:"Gemini 4 Live",k:["audio:speech","text:chat"],d:"2 Dec 2026",x:"One Live API endpoint for fast dialogue and deeper reasoning: a thinking_level dial, minimal for 3x faster time to first audio than 3.8 Live, high for multi-step tool use",u:"https://aistudio.google.com/docs/models/gemini-4-live"},
 {n:"Gemini 4 Live Translate",k:["audio:speech"],d:"2 Dec 2026",x:"Real-time speech-to-speech translation across 70-plus languages and 4,900 pairs; the first words arrive in under two seconds, about half the wait of 3.5 Live Translate",u:"https://aistudio.google.com/docs/models/gemini-4-live-translate"},
 {n:"Gemini 3.8 Flash TTS / Gemini 3.8 Flash-Lite TTS",k:["audio:speech"],d:"22 Sep 2026",x:"Builds a new voice from a natural-language prompt across 100-plus languages, and replicates one from a 30-second sample; Flash-Lite trades fidelity for throughput",u:"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-text-to-speech/"},
-{n:"DiarizationLM-Gemma-4-E4B-v1",k:["audio:speech"],d:"4 Oct 2026",x:"Post-processes a diarized transcript, fixing speaker labels across turn boundaries and backchannels without re-running the recogniser; a Gemma 4 E4B fine-tune",u:"https://huggingface.co/google/DiarizationLM-Gemma-4-E4B-v1",o:{l:"Apache 2.0",h:"https://huggingface.co/google/DiarizationLM-Gemma-4-E4B-v1",q:16,p:8}},
+{n:"DiarizationLM-Gemma-4-E4B-v1",k:["audio:speech"],d:"4 Oct 2026",x:"Post-processes a diarized transcript, fixing speaker labels across turn boundaries and backchannels without re-running the recogniser; a Gemma 4 E4B fine-tune",u:"https://huggingface.co/diarizers-community/DiarizationLM-Gemma-4-E4B-v1",o:{l:"Apache 2.0",h:"https://huggingface.co/diarizers-community/DiarizationLM-Gemma-4-E4B-v1",q:16,p:8}},
 {n:"Gemini 3.5 Pro",k:["text:chat"],d:"announced 19 May 2026, expected 2026",x:"Testing with partners; three announced launch windows have come and gone",u:"https://deepmind.google/models/gemini/pro/"},
 {n:"Gemini Embedding",k:["text:embed"],d:"14 Jul 2025",x:"",u:"https://ai.google.dev/gemini-api/docs/embeddings"},
 {n:"Gemini Embedding 2",k:["text:embed"],d:"10 Mar 2026 → GA 22 Apr 2026",x:"Natively multimodal",u:"https://ai.google.dev/gemini-api/docs/embeddings"},
@@ -520,7 +520,7 @@ const D=[
 {n:"Genie (3D)",k:["world"],d:"Jan 2024",x:"Text to 3D mesh",u:"https://lumalabs.ai/series-b"}]},
 {c:"Pika",r:"US",f:"2023",n:"independent",u:"https://pika.art",m:[
 {n:"Pika 1.0",k:["video"],d:"Nov 2023",x:"",u:"https://pika.art"},
-{n:"Pika 2.5",k:["video"],d:"2026",x:"",u:"https://create.pika.art/apps/pika-2-5"},
+{n:"Pika 2.5",k:["video"],d:"2026",x:"",u:"https://pika.art/apps/pika-2-5"},
 {n:"PikaStream",k:["video"],d:"Apr 2026",x:"Real-time 24 fps",u:"https://pika.art"},
 {n:"Pika H3 Flex",k:["video","audio:sfx"],d:"29 Oct 2026",x:"Post-trained from MiniMax H3 and distilled to six denoising steps: 480p and 768p video with synchronized stereo audio in one pass, which the API splits into five stems",u:"https://pika.art/blog/pika-h3-flex",o:{l:"MiniMax H3 community",h:"https://huggingface.co/Pika-Labs/Pika-H3-Flex",q:16,p:33}},
 {n:"Pika Enact",k:["video","world","audio:sfx"],d:"announced 17 Nov 2026, research preview",x:"Real-time layer over Pika H3 Flex: the scene keeps generating while you drag actors and props, steer a virtual camera and talk to AI actors who answer in character",u:"https://pika.art/blog/pika-enact"},
@@ -1497,6 +1497,7 @@ const D=[
 // Retirement; `n` names the version that changed, and `k`, `x` and `u` are
 // that model's tags, detail and link as they read at the time.
 const H=[
+{t:"retired",y:"2026-06-11",f:"2026-12-11",c:"OpenAI",n:"GPT-5",k:["text:chat","text:code"],x:"The generation that folded the o-series reasoning models into the main line; the mini and nano tiers go the same day",u:"https://developers.openai.com/api/docs/deprecations"},
 {t:"added",y:"2026-12-10",f:"2026-12-10",c:"Google DeepMind",n:"Gemini Transcribe 1 / Gemini Transcribe Live 1",k:["audio:speech"],x:"Speech-to-text successor to Gemini 3.5 Transcribe: 2.2% word error rate on recorded audio across 93 languages, and a Live variant at 2.6% streaming across 88",u:"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"},
 {t:"added",y:"2026-12-10",f:"2026-12-10",c:"Zyphra",n:"ZAYA1.5-8B-Diffusion",k:["text:chat","text:code"],x:"Self-speculative diffusion on the ZAYA1-8B base: one set of weights drafts seven tokens with masked diffusion and verifies them autoregressively in the same pass",u:"https://zyphra.com/our-work/zaya1.5-8b-diffusion"},
 {t:"added",y:"2026-12-09",f:"2026-12-10",c:"Kunlun Tech",n:"SkyAudio-V1",k:["audio:speech","audio:music","audio:sfx"],x:"One model for understanding, generating and editing speech, music and ambient sound: 3 s to 5 min from a prompt, over 70 edit types, 400-plus languages, 26 dialects",u:"https://github.com/SkyworkAI/SkyAudio-V1"},
@@ -2807,7 +2808,7 @@ $("views").innerHTML=VIEWS.map(([v,l])=>`<button role="tab" data-v="${v}">${l}</
 $("filters").innerHTML=CATS.map(([v,l])=>`<button data-f="${v}">${icon(v)}${l}</button>`).join("");
 // The compile stamp lives in the footer; check.js reads this literal and
 // fails if it disagrees with NOW, so bump the two together.
-$("foot").innerHTML="Compiled 10 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
+$("foot").innerHTML="Compiled 11 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
 
 // Both views carry `k`, so one category test serves them both.
 function matchCat(m){return filt==="all"||m.k.some(t=>t===filt||t.startsWith(filt+":"))}
