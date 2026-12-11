@@ -166,6 +166,7 @@ they make is in scope.
 - https://giga.chat/blog
 - https://www.radixark.com/blog
 - https://www.llamaindex.ai/blog
+- https://www.databricks.com/blog
 - https://loyal.ai/ship
 - https://infix.io
 - https://subq.ai

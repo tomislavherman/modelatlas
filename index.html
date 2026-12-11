@@ -262,6 +262,7 @@ const D=[
 {n:"GPT-6.1 Sol",k:["text:chat","text:code"],d:"29 Sep 2026 → Ultrafast 8 Oct 2026",x:"Near-Astra quality on complex coding, computer use and professional work for a fifth of Astra's token price; text and image in over a 1.05M-token context",u:"https://developers.openai.com/api/docs/models/gpt-6.1-sol"},
 {n:"GPT-6.1 Terra",k:["text:chat"],d:"26 Oct 2026",x:"The efficient tier of GPT-6.1: visual reasoning, precise computer use and natural writing, with text and image in a 1.05M-token context and effort settings up to max",u:"https://developers.openai.com/api/docs/models/gpt-6.1-terra"},
 {n:"GPT-6.2 Astra / GPT-6.2 Sol",k:["text:chat","text:code"],d:"17 Nov 2026",x:"The generation after GPT-6.1: Astra for the hardest long-running projects, Sol as the default tier for everyday coding and agents at $2 and $10 per MTok; 1.05M-token context",u:"https://developers.openai.com/api/docs/models/gpt-6.2-astra"},
+{n:"GPT-6.3 Astra",k:["text:chat","text:code"],d:"11 Dec 2026",x:"Flagship successor to GPT-6.2 Astra for coding, visual design and professional work; reads audio and video directly as tokens rather than transcripts or still frames",u:"https://developers.openai.com/api/docs/models/gpt-6.3-astra"},
 {n:"GPT-5-Codex",k:["text:code"],d:"23 Sep 2025, shut down 23 Jul 2026",x:"Agentic coding variant of GPT-5"},
 {n:"GPT-5.2-Codex",k:["text:code"],d:"Dec 2025, shut down 23 Jul 2026",x:"Agentic coding variant of GPT-5.2, tuned for long-horizon work with context compaction and stronger on large refactors, Windows environments and cybersecurity",u:"https://openai.com/index/introducing-gpt-5-2-codex/"},
 {n:"GPT-5.3-Codex",k:["text:code"],d:"5 Feb 2026, API ends 1 Apr 2027",x:"The base model behind GitHub Copilot Business and Enterprise",u:"https://openai.com/index/gpt-5-3-codex-system-card/"},
@@ -1486,6 +1487,8 @@ const D=[
 {n:"Bayan Listen / Bayan Speak",k:["audio:speech"],d:"8 Dec 2026",x:"Arabic and English voice pair: Listen streams speech-to-text across Gulf, Levantine and Maghrebi dialects with code-switching, Speak reads back with pronunciation control",u:"https://inception42.ai/news/bayan-launch"}]},
 {c:"Spirit AI",r:"CN",f:"2024",n:"independent",u:"https://www.spirit-ai.com/en/",m:[
 {n:"Spirit v1.8",k:["robotics"],d:"7 Dec 2026",x:"Embodied foundation model built for data efficiency: beats v1.5’s action-prediction error with 500 hours of pretraining against its 5,000, and 40.4% zero-shot on 66 unseen tasks",u:"https://huggingface.co/Spirit-AI-robotics/Spirit-v1.8-Moz1",o:{l:"Apache 2.0",h:"https://huggingface.co/Spirit-AI-robotics/Spirit-v1.8-Moz1",q:16,p:5.3}}]},
+{c:"Databricks",r:"US",f:"2013",n:"independent",u:"https://www.databricks.com",m:[
+{n:"Instructed-Retriever-2",k:["text:embed"],d:"11 Dec 2026",x:"Small search model that writes its own queries and reranks results across workspace tables, documents and apps like Slack and Jira; powers search in Genie Agents",u:"https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data"}]},
 ];
 
 // Every change the atlas has recorded: a model released, a model announced
@@ -1501,6 +1504,8 @@ const D=[
 // Retirement; `n` names the version that changed, and `k`, `x` and `u` are
 // that model's tags, detail and link as they read at the time.
 const H=[
+{t:"added",y:"2026-12-11",f:"2026-12-11",c:"OpenAI",n:"GPT-6.3 Astra",k:["text:chat","text:code"],x:"Flagship successor to GPT-6.2 Astra for coding, visual design and professional work; reads audio and video directly as tokens rather than transcripts or still frames",u:"https://developers.openai.com/api/docs/models/gpt-6.3-astra"},
+{t:"added",y:"2026-12-11",f:"2026-12-11",c:"Databricks",n:"Instructed-Retriever-2",k:["text:embed"],x:"Small search model that writes its own queries and reranks results across workspace tables, documents and apps like Slack and Jira; powers search in Genie Agents",u:"https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data"},
 {t:"added",y:"2026-12-10",f:"2026-12-11",c:"SenseTime",n:"SenseNova Realita",k:["avatar","audio:speech"],x:"Streaming digital human from one reference image: speech and video generated chunk by chunk, taking a fresh motion prompt every 0.71 seconds, for runs up to 24 hours",u:"https://www.sensetime.com/cn/news/sensenova-realita-open-source-api-20261211-1238"},
 {t:"added",y:"2026-12",f:"2026-12-11",c:"SenseTime",n:"Kairos 3.2",k:["robotics","world"],x:"World-action model for physical agents: a planner issues goals, subtasks or single motions and it executes them across embodiments, in 100 ms a step on a Jetson Thor",u:"https://www.sensetime.com/cn/news/daxiao-kaiwu-world-action-model-3-20261211-1402"},
 {t:"announced",y:"2026-12-01",f:"2026-12-11",c:"OpenAI",n:"GPT-6.2 Cyber",k:["text:code"],x:"Cyber tier of GPT-6.2, promised stronger performance on cyber tasks and more efficient token use than GPT-6-Cyber; no benchmarks, pricing or model ID published",u:"https://openai.com/index/openai-aws-reinvent-2026/"},
