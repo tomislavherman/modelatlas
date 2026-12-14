@@ -886,7 +886,7 @@ const D=[
 {n:"HunyuanImage 3.0",k:["image"],d:"Jan 2026, hosted API ends 12 Nov 2026",x:"80B mixture of experts, open weights",u:"https://github.com/Tencent-Hunyuan",o:{l:"Tencent Hunyuan community",h:"https://huggingface.co/tencent/HunyuanImage-3.0",q:16,p:83}},
 {n:"Hy Image 3.5 Preview",k:["image"],d:"22 Sep 2026",x:"Unifies generation with multi-round conversational editing, takes up to 20 reference images against 3.0's three, and renders directly at 4096×4096"},
 {n:"WeGen2",k:["image"],d:"2 Dec 2026",x:"WeChat Vision's unified generation, editing and composition in native pixel space: 61B with 7B active, and no latent autoencoder or vision encoder at inference",u:"https://wechatcv.github.io/WeGen2/",o:{h:"https://huggingface.co/GrayShine/WeGen2",q:16,p:61}},
-{n:"Hunyuan3D / HunyuanWorld",k:["world"],d:"Nov 2024 → Apr 2026",x:"Open weights",u:"https://3d.hunyuan.tencent.com",o:{l:"Tencent Hunyuan community",h:"https://huggingface.co/tencent/Hunyuan3D-2"}},
+{n:"Hunyuan3D / HunyuanWorld",k:["world"],d:"Nov 2024 → Apr 2026, legacy Hy3D API ends 4 Jan 2027",x:"Open weights",u:"https://3d.hunyuan.tencent.com",o:{l:"Tencent Hunyuan community",h:"https://huggingface.co/tencent/Hunyuan3D-2"}},
 {n:"Hy3D 3.6",k:["world"],d:"27 Nov 2026",x:"Text- or image-to-3D for production assets: watertight meshes up to 2 million faces with 8K PBR textures, against 1.5M and 4K before, plus part splitting and rigging",u:"https://cloud.tencent.com/act/pro/hy3d-3.6"},
 {n:"HunyuanVideo-Avatar",k:["avatar"],d:"May 2025",x:"",u:"https://github.com/Tencent-Hunyuan/HunyuanVideo-Avatar",o:{l:"Tencent Hunyuan community",h:"https://huggingface.co/tencent/HunyuanVideo-Avatar"}},
 {n:"AuK / AuK-Flash",k:["audio:speech"],d:"9 Sep 2026",x:"1.5B speech model driven by natural-language instructions: zero-shot TTS, content and emotion edits, de-accenting, enhancement and separation; Flash is a 4-step distill",u:"https://huggingface.co/tencent/AuK",o:{l:"MIT",h:"https://huggingface.co/tencent/AuK",p:1.5}},
@@ -2863,7 +2863,7 @@ $("views").innerHTML=VIEWS.map(([v,l])=>`<button role="tab" data-v="${v}">${l}</
 $("filters").innerHTML=CATS.map(([v,l])=>`<button data-f="${v}">${icon(v)}${l}</button>`).join("");
 // The compile stamp lives in the footer; check.js reads this literal and
 // fails if it disagrees with NOW, so bump the two together.
-$("foot").innerHTML="Compiled 13 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
+$("foot").innerHTML="Compiled 14 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
 
 // Both views carry `k`, so one category test serves them both.
 function matchCat(m){return filt==="all"||m.k.some(t=>t===filt||t.startsWith(filt+":"))}
