@@ -1533,6 +1533,8 @@ const D=[
 // Retirement; `n` names the version that changed, and `k`, `x` and `u` are
 // that model's tags, detail and link as they read at the time.
 const H=[
+{t:"retired",y:"2026-12-08",f:"2026-12-15",c:"Google DeepMind",n:"Lyria RealTime",k:["audio:music"],x:"Streaming instrumental music over WebSockets, steered by text prompts mid-performance: 48kHz stereo with about two seconds of control latency",u:"https://aistudio.google.com/docs/models/lyria-realtime-exp"},
+{t:"retired",y:"2026-12-01",f:"2026-12-15",c:"Google DeepMind",n:"Gemini 4 Argon",k:["text:chat","text:code"],x:"First of the Gemini 4 generation, trained for defensive security: patches the vulnerabilities it finds, tying first on CWE-bench v1 at 68%; Fairwind defenders first",u:"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/"},
 {t:"added",y:"2026-12-14",f:"2026-12-14",c:"Kuaishou",n:"Kling 4.5 Preview",k:["video","audio:sfx"],x:"Up to 45 seconds in one generation from prompts of 16,000 tokens, layered stereo audio and lip-synced dialogue in 18 more languages; a 480p draft precedes the 1080p render",u:"https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access"},
 {t:"added",y:"2026-12-14",f:"2026-12-14",c:"Suno",n:"Suno v6.1 / v6.1-wild",k:["audio:music"],x:"Built on v6: clearer vocals, fidelity that holds through long songs, cleaner stem separation and closer MIDI and cue following; v6.1-wild varies each take more",u:"https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration"},
 {t:"added",y:"2026-12-14",f:"2026-12-14",c:"SenseTime",n:"SenseNova 6.9 Flash",k:["world","video","text:chat"],x:"Unified understanding and generation at Flash scale: builds 3D scenes with set camera viewpoints, renders video from code and emits interactive environments for robots",u:"https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902"},
@@ -2875,7 +2877,7 @@ $("views").innerHTML=VIEWS.map(([v,l])=>`<button role="tab" data-v="${v}">${l}</
 $("filters").innerHTML=CATS.map(([v,l])=>`<button data-f="${v}">${icon(v)}${l}</button>`).join("");
 // The compile stamp lives in the footer; check.js reads this literal and
 // fails if it disagrees with NOW, so bump the two together.
-$("foot").innerHTML="Compiled 14 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
+$("foot").innerHTML="Compiled 15 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
 
 // Both views carry `k`, so one category test serves them both.
 function matchCat(m){return filt==="all"||m.k.some(t=>t===filt||t.startsWith(filt+":"))}
