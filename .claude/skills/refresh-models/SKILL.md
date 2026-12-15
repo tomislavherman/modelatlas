@@ -115,6 +115,7 @@ they make is in scope.
 - https://research.nvidia.com/labs/nemotron/projects/
 - https://pika.art/blog
 - https://kling.ai/blog
+- https://pixverse.ai/en/blog
 - https://sand.ai/research
 - https://gradium.ai/blog
 - https://fish.audio/blog
