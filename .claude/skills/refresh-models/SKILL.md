@@ -65,6 +65,7 @@ they make is in scope.
 - https://deepmind.google/blog/
 - https://research.google/blog/
 - https://research.meta.ai/blog
+- https://about.fb.com/news/
 - https://grok.com/news
 - https://api-docs.deepseek.com/updates
 - https://qwen.ai/blog
