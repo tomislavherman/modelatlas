@@ -1561,6 +1561,8 @@ const D=[
 {n:"Param2-Embedding-1.4B",k:["text:embed"],d:"16 Dec 2026",x:"Text embeddings for English and the 22 scheduled Indian languages, 2,048-dimension vectors, truncatable to 256; its own evaluation puts it first on MTEB Indic v1 at 79.97",u:"https://bharatgen.com/models/text/param-2-embedding",o:{l:"Apache 2.0",h:"https://huggingface.co/bharatgenai/Param2-Embedding-1.4B",q:16,p:1.4}}]},
 {c:"Krummholz AI",r:"US",f:"2026",n:"independent",u:"https://krummholz.ai",m:[
 {n:"Atlantic 27B 1.0 / Atlantic Lite 4B 1.0",k:["text:chat"],d:"7 Dec 2026",x:"Open-weight pair from a small Maine lab, built to search before answering: on its 832-question release gate the 27B gave 751 correct answers or abstentions and none wrong",u:"https://krummholz.ai/field-notes/atlantic-1-0/",o:{l:"Apache 2.0",h:"https://huggingface.co/krummholz-ai/Atlantic-27B-1.0",q:4,p:[4,27]}}]},
+{c:"Landbase",r:"US",f:"2024",n:"independent",u:"https://www.landbase.com",m:[
+{n:"Landmark-1",k:["text:chat"],d:"17 Dec 2026",x:"Extracts a user-defined schema from one document in a single call and generates no text; each value is tied to its span in the source and carries a confidence score",u:"https://www.landbase.com/blog/introducing-landmark"}]},
 ];
 
 // Every change the atlas has recorded: a model released, a model announced
@@ -1576,6 +1578,7 @@ const D=[
 // Retirement; `n` names the version that changed, and `k`, `x` and `u` are
 // that model's tags, detail and link as they read at the time.
 const H=[
+{t:"added",y:"2026-12-17",f:"2026-12-18",c:"Landbase",n:"Landmark-1",k:["text:chat"],x:"Extracts a user-defined schema from one document in a single call and generates no text; each value is tied to its span in the source and carries a confidence score",u:"https://www.landbase.com/blog/introducing-landmark"},
 {t:"added",y:"2026-12-17",f:"2026-12-17",c:"Mistral AI",n:"Mistral 5 Nano / Mistral 5 Flash",k:["text:chat","text:code"],x:"Open-weight preview pair built with NVIDIA: Nano is 95B with 7B active and runs on one Hopper GPU, Flash 422B with 24B active and scores 40.4 on the AA Intelligence Index",u:"https://mistral.ai/news/mistral-5/"},
 {t:"added",y:"2026-12-17",f:"2026-12-17",c:"Thinking Machines Lab",n:"Inkling Interaction",k:["audio:speech","text:chat"],x:"410B mixture of experts with 11.6B active that listens, watches and speaks at once, forking parallel branches to run tools without pausing; it starts speaking in 0.55s",u:"https://thinkingmachines.ai/news/inkling-interaction/"},
 {t:"added",y:"2026-12-17",f:"2026-12-17",c:"IBM",n:"Granite Switch 4.2 8B Preview",k:["text:chat"],x:"Granite 4.2 base composed with a Shadow Residual guardian adapter and eleven activation probes, each fired by a control token, so one endpoint chats, judges or classifies",u:"https://huggingface.co/ibm-granite/granite-switch-4.2-preview"},
@@ -2961,7 +2964,7 @@ $("views").innerHTML=VIEWS.map(([v,l])=>`<button role="tab" data-v="${v}">${l}</
 $("filters").innerHTML=CATS.map(([v,l])=>`<button data-f="${v}">${icon(v)}${l}</button>`).join("");
 // The compile stamp lives in the footer; check.js reads this literal and
 // fails if it disagrees with NOW, so bump the two together.
-$("foot").innerHTML="Compiled 17 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
+$("foot").innerHTML="Compiled 18 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
 
 // Both views carry `k`, so one category test serves them both.
 function matchCat(m){return filt==="all"||m.k.some(t=>t===filt||t.startsWith(filt+":"))}
