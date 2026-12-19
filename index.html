@@ -1587,6 +1587,8 @@ const D=[
 {n:"AliceAI-T5-35B-A0.6B",k:["text:chat"],d:"11 Sep 2026",x:"Encoder-decoder base with sparse mixture-of-experts layers, 0.6B active of 35B, built for the short search-grounded answers Alice AI Search needs fast",u:"https://huggingface.co/yandex/AliceAI-T5-35B-A0.6B",o:{h:"https://huggingface.co/yandex/AliceAI-T5-35B-A0.6B",q:16,p:35}},
 {n:"Alice AI LLM / Alice AI VLM",k:["text:chat"],d:"28 Oct 2025",x:"Mixture-of-experts language model and its vision-language sibling behind the Alice assistant, renamed from YandexGPT; the LLM serves 128k in Yandex AI Studio",u:"https://yandex.com/company/news/2025-10-28-01"},
 {n:"Alice AI Art",k:["image"],d:"28 Oct 2025",x:"Text-to-image model behind the Alice assistant, renamed from YandexART; Yandex AI Studio serves it as aliceai-image-art-3.0",u:"https://yandex.com/company/news/2025-10-28-01"}]},
+{c:"Xmax AI",r:"SG",f:"unknown",n:"independent",u:"https://xmax.ai",m:[
+{n:"Xmax X2.2 / Xmax X2.2-Flash",k:["video"],d:"18 Dec 2026",x:"Transforms a live camera feed as it runs rather than rendering a clip afterwards: character, outfit, background and style swaps at about 200ms latency, up to 1080p"}]},
 ];
 
 // Every change the atlas has recorded: a model released, a model announced
@@ -1602,6 +1604,7 @@ const D=[
 // Retirement; `n` names the version that changed, and `k`, `x` and `u` are
 // that model's tags, detail and link as they read at the time.
 const H=[
+{t:"added",y:"2026-12-18",f:"2026-12-19",c:"Xmax AI",n:"Xmax X2.2 / Xmax X2.2-Flash",k:["video"],x:"Transforms a live camera feed as it runs rather than rendering a clip afterwards: character, outfit, background and style swaps at about 200ms latency, up to 1080p",u:"https://xmax.ai"},
 {t:"added",y:"2026-12-18",f:"2026-12-19",c:"Meta",n:"Muse Glimmer 1.5",k:["text:chat","text:code"],x:"30B dense multimodal successor taking image and video in, with reasoning effort from low to xhigh; the INT4 build plus a 1M-token KV cache fits in 22.1 GiB",u:"https://research.meta.ai/blog/muse-glimmer-1-5/"},
 {t:"added",y:"2026-09-21",f:"2026-12-19",c:"Yandex",n:"AliceAI-Foundation-80B-A3B-Base",k:["text:chat"],x:"Open base trained from scratch, no post-training or alignment: 3B active of 80B across 512 routed experts and one shared, over a 262k context",u:"https://huggingface.co/yandex/AliceAI-Foundation-80B-A3B-Base"},
 {t:"added",y:"2026-09-11",f:"2026-12-19",c:"Yandex",n:"AliceAI-T5-35B-A0.6B",k:["text:chat"],x:"Encoder-decoder base with sparse mixture-of-experts layers, 0.6B active of 35B, built for the short search-grounded answers Alice AI Search needs fast",u:"https://huggingface.co/yandex/AliceAI-T5-35B-A0.6B"},
