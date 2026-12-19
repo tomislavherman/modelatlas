@@ -169,6 +169,7 @@ they make is in scope.
 - https://prismml.com/blog
 - https://rocm.blogs.amd.com/blog/category/applications-models.html
 - https://giga.chat/blog
+- https://yandex.com/company/news
 - https://www.radixark.com/blog
 - https://www.llamaindex.ai/blog
 - https://grafana.com/blog/
@@ -236,7 +237,7 @@ same way as a newsroom, one call per organisation:
 
 ```sh
 for a in openai google microsoft facebook meta-models apodex ibm-granite nvidia Efficient-Large-Model baidu Amazon-FMR \
-  black-forest-labs briaai Cactus-Compute Alibaba-DAMO-Academy Wan-AI kandinskylab ai-sage Lightricks ideogram-ai mistralai \
+  black-forest-labs briaai Cactus-Compute Alibaba-DAMO-Academy Wan-AI kandinskylab ai-sage yandex Lightricks ideogram-ai mistralai \
   allenai openeurollm MiniMaxAI Motif-Technologies Qwen FunAudioLLM OpenMOSS-Team tencent GrayShine sensenova ACERobotics ByteDance-Seed zai-org inclusionAI Edge0 \
   stepfun-ai ACE-Music internlm deepseek-ai moonshotai IFM inception42 NoizAI CohereLabs Aleph-Alpha openbmb \
   bosonai Skywork InternRobotics gradium apple baselabs LightOriginsHQ PramaLLC poolside \
