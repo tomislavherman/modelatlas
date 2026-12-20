@@ -726,6 +726,7 @@ const D=[
 {n:"Nova 3",k:["audio:speech"],d:"12 Feb 2025 → 55 languages 23 Oct 2026 → 36 monolingual languages 16 Nov 2026",x:"Speech-to-text, and the first Deepgram model to transcribe multilingual speech in real time, code-switching across 55 languages without routing",u:"https://deepgram.com/learn/introducing-nova-3-speech-to-text-api"},
 {n:"Aura 2",k:["audio:speech"],d:"15 Apr 2025",x:"Text-to-speech aimed at enterprise rather than performance: passwords, medical terms and alphanumeric identifiers read correctly, under 200ms",u:"https://deepgram.com/learn/introducing-aura-2-enterprise-text-to-speech"},
 {n:"Flux STT",k:["audio:speech"],d:"29 Oct 2025 → multilingual GA 29 Apr 2026",x:"Conversational speech recognition with transcription and turn detection in one model, so a voice agent knows a speaker has finished rather than waiting out silence",u:"https://deepgram.com/learn/introducing-flux-conversational-speech-recognition"},
+{n:"Flux STT v1.5",k:["audio:speech"],d:"17 Dec 2026",x:"Each turn is transcribed with the earlier conversation as context, which helps most on short replies like a name or an account number; 55 languages, up from 10",u:"https://developers.deepgram.com/changelog/2026/12/17"},
 {n:"Flux TTS",k:["audio:speech"],d:"12 Aug 2026 → multilingual GA 1 Dec 2026",x:"Conversation-native turn handling, now multilingual in 41 languages on an engine separate from the English model",u:"https://deepgram.com/product/text-to-speech"},
 {n:"Nova 3 Medical",k:["audio:speech"],d:"3 Mar 2025 → multilingual 6 Oct 2026",x:"Nova-3 variant for clinical speech, tuned for medication, diagnostic and procedure terms; multilingual mode code-switches across ten languages in batch and streaming",u:"https://deepgram.com/learn/introducing-nova-3-medical-speech-to-text-api"},
 {n:"Nova 3 Pharma",k:["audio:speech"],d:"17 Sep 2026",x:"Nova-3 variant purpose-built for pharmaceutical vocabulary, tuned for accurate drug-name recognition; English only, across eight regional variants",u:"https://developers.deepgram.com/changelog/2026/9/17"}]},
@@ -1607,6 +1608,7 @@ const D=[
 // Retirement; `n` names the version that changed, and `k`, `x` and `u` are
 // that model's tags, detail and link as they read at the time.
 const H=[
+{t:"added",y:"2026-12-17",f:"2026-12-20",c:"Deepgram",n:"Flux STT v1.5",k:["audio:speech"],x:"Each turn is transcribed with the earlier conversation as context, which helps most on short replies like a name or an account number; 55 languages, up from 10",u:"https://developers.deepgram.com/changelog/2026/12/17"},
 {t:"added",y:"2026-12-18",f:"2026-12-19",c:"AMD",n:"Zebra-Instella-MoE-Base-1M",k:["text:chat"],x:"Instella-MoE-16B-A3B upcycled into a hybrid of latent attention and gated delta-net layers, stretched to a million tokens; four research base checkpoints, 2.8B active",u:"https://rocm.blogs.amd.com/artificial-intelligence/zebra-instella-1m/README.html"},
 {t:"added",y:"2026-12-05",f:"2026-12-19",c:"Migu Music",n:"MGC Music",k:["audio:music"],x:"Guofeng music model built on Chinese traditional theory: a score model plans the pentatonic mode and melody before audio, so style sits in the score not the prompt"},
 {t:"added",y:"2026-12-18",f:"2026-12-19",c:"Xmax AI",n:"Xmax X2.2 / Xmax X2.2-Flash",k:["video"],x:"Transforms a live camera feed as it runs rather than rendering a clip afterwards: character, outfit, background and style swaps at about 200ms latency, up to 1080p",u:"https://xmax.ai"},
@@ -3017,7 +3019,7 @@ $("views").innerHTML=VIEWS.map(([v,l])=>`<button role="tab" data-v="${v}">${l}</
 $("filters").innerHTML=CATS.map(([v,l])=>`<button data-f="${v}">${icon(v)}${l}</button>`).join("");
 // The compile stamp lives in the footer; check.js reads this literal and
 // fails if it disagrees with NOW, so bump the two together.
-$("foot").innerHTML="Compiled 19 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
+$("foot").innerHTML="Compiled 20 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
 
 // Both views carry `k`, so one category test serves them both.
 function matchCat(m){return filt==="all"||m.k.some(t=>t===filt||t.startsWith(filt+":"))}
