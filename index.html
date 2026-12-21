@@ -1596,6 +1596,7 @@ const D=[
 {n:"Alice AI LLM / Alice AI VLM",k:["text:chat"],d:"28 Oct 2025",x:"Mixture-of-experts language model and its vision-language sibling behind the Alice assistant, renamed from YandexGPT; the LLM serves 128k in Yandex AI Studio",u:"https://yandex.com/company/news/2025-10-28-01"},
 {n:"Alice AI Art",k:["image"],d:"28 Oct 2025",x:"Text-to-image model behind the Alice assistant, renamed from YandexART; Yandex AI Studio serves it as aliceai-image-art-3.0",u:"https://yandex.com/company/news/2025-10-28-01"}]},
 {c:"Xmax AI",r:"SG",f:"unknown",n:"independent",u:"https://xmax.ai",m:[
+{n:"Xmax X2.0",k:["video"],d:"15 Jul 2026",x:"Made video interactive while it plays rather than rendering a finished clip first: real-time person swaps, outfit changes and style transfer, with an API from launch"},
 {n:"Xmax X2.2 / Xmax X2.2-Flash",k:["video"],d:"18 Dec 2026",x:"Transforms a live camera feed as it runs rather than rendering a clip afterwards: character, outfit, background and style swaps at about 200ms latency, up to 1080p"}]},
 ];
 
@@ -1612,6 +1613,7 @@ const D=[
 // Retirement; `n` names the version that changed, and `k`, `x` and `u` are
 // that model's tags, detail and link as they read at the time.
 const H=[
+{t:"added",y:"2026-07-15",f:"2026-12-21",c:"Xmax AI",n:"Xmax X2.0",k:["video"],x:"Made video interactive while it plays rather than rendering a finished clip first: real-time person swaps, outfit changes and style transfer, with an API from launch",u:"https://xmax.ai"},
 {t:"added",y:"2026-12",f:"2026-12-20",c:"Meta",n:"SpidR 2.0",k:["audio:speech"],x:"Speech encoder behind GSLM2, supplying the discrete units its language models continue from: 12 layers, eight codebooks of 256 codes, trained on LibriSpeech-960h",u:"https://huggingface.co/facebook/spidr-2.0"},
 {t:"added",y:"2026-12",f:"2026-12-20",c:"Zyphra",n:"FuseAlign v2",k:["audio:speech"],x:"Word-level forced aligner: audio and its transcript in, each word’s start and end on a 1 ms grid out with a presence probability; 73 languages, refined on Dutch hand labels",u:"https://huggingface.co/Zyphra/zyphra-fusealign-v2"},
 {t:"added",y:"2026-12-17",f:"2026-12-20",c:"LlamaIndex",n:"OCRia-1.7-4B / OCRia-1.7-2B",k:["text:chat"],x:"Document parser in 4B and 2B sizes: the first OCRia to cross 90 on ParseBench-2, with better chart extraction, table reconstruction and handwriting than 1.5",u:"https://www.llamaindex.ai/blog/introducing-ocria-1-7"},
@@ -3027,7 +3029,7 @@ $("views").innerHTML=VIEWS.map(([v,l])=>`<button role="tab" data-v="${v}">${l}</
 $("filters").innerHTML=CATS.map(([v,l])=>`<button data-f="${v}">${icon(v)}${l}</button>`).join("");
 // The compile stamp lives in the footer; check.js reads this literal and
 // fails if it disagrees with NOW, so bump the two together.
-$("foot").innerHTML="Compiled 20 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
+$("foot").innerHTML="Compiled 21 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
 
 // Both views carry `k`, so one category test serves them both.
 function matchCat(m){return filt==="all"||m.k.some(t=>t===filt||t.startsWith(filt+":"))}
