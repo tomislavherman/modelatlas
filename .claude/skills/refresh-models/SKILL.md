@@ -70,7 +70,7 @@ they make is in scope.
 - https://api-docs.deepseek.com/updates
 - https://qwen.ai/blog
 - https://ernie.baidu.com/blog
-- https://forum.moonshot.ai/c/announcement/5
+- https://www.kimi.com/en/blog
 - https://seed.bytedance.com/en/blog_list/visual
 - https://seed.bytedance.com/en/blog_list/audio
 - https://www.minimax.io/blog
