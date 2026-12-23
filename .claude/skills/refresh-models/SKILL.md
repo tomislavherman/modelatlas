@@ -158,6 +158,7 @@ they make is in scope.
 - https://ir.weride.ai/news-events/news-releases
 - https://inception42.ai/news
 - https://www.sarvam.ai/blogs
+- https://www.bharatgen.com/blogs
 - https://chariot.in/news
 - https://hindsight.ai/oss/blog
 - https://www.deepl.com/en/press-release
