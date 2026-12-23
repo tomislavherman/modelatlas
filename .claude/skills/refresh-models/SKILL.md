@@ -142,6 +142,7 @@ they make is in scope.
 - https://dreamlabs.ai/research/
 - https://www.hcompany.ai/blog
 - https://www.krea.ai/blog
+- https://blog.comfy.org/archive
 - https://kyutai.org/
 - https://odyssey.systems/writing
 - https://spaitial.ai/blog
