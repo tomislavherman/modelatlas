@@ -148,6 +148,7 @@ they make is in scope.
 - https://spaitial.ai/blog
 - https://worldlabs.ai/blog
 - https://www.nianticspatial.com/blog
+- https://generalistai.com/blog
 - https://www.agibot.com/news
 - https://www.horizon.auto/news
 - https://x2robot.com/en/blog
