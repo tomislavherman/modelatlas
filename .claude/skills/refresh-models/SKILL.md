@@ -62,6 +62,7 @@ they make is in scope.
 - https://www.anthropic.com/news
 - https://openai.com/news/
 - https://community.openai.com/c/announcements
+- https://deploymentsafety.openai.com/
 - https://deepmind.google/blog/
 - https://research.google/blog/
 - https://research.meta.ai/blog
