@@ -75,7 +75,6 @@ they make is in scope.
 - https://seed.bytedance.com/en/blog_list/visual
 - https://seed.bytedance.com/en/blog_list/audio
 - https://www.minimax.io/blog
-- https://www.ant-ling.com/en/
 - https://developer.ant-ling.com/en/blogs
 - https://www.tencent.com/newsroom/
 - https://www.sensetime.com/cn/news
@@ -182,6 +181,7 @@ they make is in scope.
 - https://subq.ai
 - https://tether.io/news/
 - https://nace.ai/blog
+- https://www.landbase.com/blog
 
 Then read the API changelogs. A point release such as Gemini Omni 1.1 Flash
 gets a developer-blog post and a changelog line, not a headline, and the
