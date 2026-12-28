@@ -89,9 +89,9 @@ they make is in scope.
 - https://cognition.com/blog
 - https://reflection.ai/blog
 - https://thinkingmachines.ai/news
+- https://thinkingmachines.ai/blog/
 - https://celeris.ai/blog
 - https://boson.ai/blog
-- https://www.inceptionlabs.ai/research
 - https://aws.amazon.com/about-aws/whats-new/recent/feed/
 - https://far.amazon/blog/
 - https://cohere.com/blog
