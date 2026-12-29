@@ -391,6 +391,7 @@ const D=[
 {n:"Muse Video 2",k:["video","audio:sfx"],d:"16 Dec 2026",x:"Clips of up to 30 seconds with audio synchronised to the picture, extended scene by scene into longer stories, and keyframe editing that changes a shot at a chosen timestamp",u:"https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"},
 {n:"MusicGen",k:["audio:music"],d:"Jun 2023",x:"Open weights, part of AudioCraft",u:"https://audiocraft.metademolab.com/musicgen.html",o:{l:"CC BY-NC 4.0",h:"https://huggingface.co/facebook/musicgen-large",p:3.3}},
 {n:"AudioGen",k:["audio:sfx"],d:"Jul 2023",x:"Text to sound effects, open weights",u:"https://audiocraft.metademolab.com/audiogen.html",o:{l:"CC BY-NC 4.0",h:"https://huggingface.co/facebook/audiogen-medium",p:1.5}},
+{n:"Stem Fission",k:["audio:music"],d:"Dec 2026",x:"Splits a song into vocals, drums, bass and other, conditioned on embeddings from a self-supervised music model; listeners rate its stems as highly as the real ones",u:"https://huggingface.co/facebook/stem-fission",o:{l:"MIT",h:"https://huggingface.co/facebook/stem-fission",p:[0.44,1.03]}},
 {n:"Voicebox / Seamless",k:["audio:speech"],d:"16 Jun 2023 →",x:"Speech generation and speech translation research",u:"https://ai.meta.com/research/seamless-communication/"},
 {n:"GSLM2",k:["audio:speech"],d:"18 Dec 2026",x:"Generative spoken language models at four sizes, continuing speech from SpidR 2.0 unit IDs rather than text; non-commercial research weights from the GSLM2 paper",u:"https://huggingface.co/facebook/gslm2-6.5b",o:{l:"CC BY-NC 4.0",h:"https://huggingface.co/facebook/gslm2-6.5b",p:[0.09,6.5]}},
 {n:"SpidR 2.0",k:["audio:speech"],d:"18 Dec 2026",x:"Speech encoder behind GSLM2, supplying the discrete units its language models continue from: 12 layers, eight codebooks of 256 codes, trained on LibriSpeech-960h",u:"https://huggingface.co/facebook/spidr-2.0",o:{l:"CC BY-NC 4.0",h:"https://huggingface.co/facebook/spidr-2.0"}},
@@ -1683,6 +1684,7 @@ const D=[
 // Retirement; `n` names the version that changed, and `k`, `x` and `u` are
 // that model's tags, detail and link as they read at the time.
 const H=[
+{t:"added",y:"2026-12",f:"2026-12-29",c:"Meta",n:"Stem Fission",k:["audio:music"],x:"Splits a song into vocals, drums, bass and other, conditioned on embeddings from a self-supervised music model; listeners rate its stems as highly as the real ones",u:"https://huggingface.co/facebook/stem-fission"},
 {t:"added",y:"2026-12-17",f:"2026-12-28",c:"Google DeepMind",n:"EmbeddingGemma for Biomedicine",k:["text:embed"],x:"EmbeddingGemma 2 post-trained for biomedicine: medical images, clinical notes and single-cell RNA-seq into one 768-dim space, 440M active for text and images",u:"https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed"},
 {t:"added",y:"2026-12-28",f:"2026-12-28",c:"Dexmal",n:"DM1-Flash",k:["robotics"],x:"5B robot foundation model unifying reasoning and dexterous manipulation in one policy: Thinking and Non-Thinking modes, and zero-shot transfer across embodiments",u:"https://github.com/dexmal/opendm"},
 {t:"added",y:"2026-12",f:"2026-12-28",c:"inclusionAI",n:"DT-OCR-1.0",k:["text:chat"],x:"0.8B document OCR on a Qwen3.5 backbone: printed text, LaTeX formulas and table structure from a cropped region, or whole pages to Markdown and JSON; 97.83 on OmniDocBench v1.6",u:"https://huggingface.co/inclusionAI/DT-OCR-1.0"},
@@ -3167,7 +3169,7 @@ $("views").innerHTML=VIEWS.map(([v,l])=>`<button role="tab" data-v="${v}">${l}</
 $("filters").innerHTML=CATS.map(([v,l])=>`<button data-f="${v}">${icon(v)}${l}</button>`).join("");
 // The compile stamp lives in the footer; check.js reads this literal and
 // fails if it disagrees with NOW, so bump the two together.
-$("foot").innerHTML="Compiled 28 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
+$("foot").innerHTML="Compiled 29 Dec 2026 · "+D.length+" companies · "+D.reduce((a,c)=>a+c.m.length,0)+" models. Company founding dates and ownership are the stable part of this map; model version numbers move monthly and some smaller entries are approximate. Verify anything load-bearing against the vendor's own announcement.";
 
 // Both views carry `k`, so one category test serves them both.
 function matchCat(m){return filt==="all"||m.k.some(t=>t===filt||t.startsWith(filt+":"))}
