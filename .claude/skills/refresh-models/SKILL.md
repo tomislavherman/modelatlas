@@ -76,6 +76,7 @@ they make is in scope.
 - https://seed.bytedance.com/en/blog_list/audio
 - https://www.minimax.io/blog
 - https://developer.ant-ling.com/en/blogs
+- https://www.inclusion-ai.org/LLaDA-Research/blog/
 - https://www.tencent.com/newsroom/
 - https://www.sensetime.com/cn/news
 - https://www.unisound.com/en/research
