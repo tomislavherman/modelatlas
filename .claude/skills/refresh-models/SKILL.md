@@ -151,6 +151,7 @@ they make is in scope.
 - https://www.nianticspatial.com/blog
 - https://generalistai.com/blog
 - https://www.agibot.com/news
+- https://www.ai2robotics.com/news/
 - https://www.horizon.auto/news
 - https://x2robot.com/en/blog
 - https://www.engineai.com.cn/about-news.html
