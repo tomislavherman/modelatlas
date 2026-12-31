@@ -247,7 +247,7 @@ same way as a newsroom, one call per organisation:
 for a in openai google microsoft facebook meta-models apodex ibm-granite nvidia Efficient-Large-Model baidu Amazon-FMR \
   black-forest-labs briaai Cactus-Compute Alibaba-DAMO-Academy Wan-AI kandinskylab ai-sage yandex Lightricks ideogram-ai mistralai \
   allenai openeurollm MiniMaxAI Motif-Technologies Qwen FunAudioLLM OpenMOSS-Team tencent GrayShine sensenova ACERobotics ByteDance-Seed zai-org inclusionAI Edge0 \
-  stepfun-ai ACE-Music internlm deepseek-ai moonshotai IFM inception42 NoizAI CohereLabs Aleph-Alpha openbmb \
+  stepfun-ai ACE-Music internlm deepseek-ai XingChen-AGI moonshotai IFM inception42 NoizAI CohereLabs Aleph-Alpha openbmb \
   bosonai adventists-ai Skywork InternRobotics gradium apple baselabs LightOriginsHQ PramaLLC poolside LumiOpen ServiceNow-AI \
   Agnes-AI XiaomiRobotics XiaomiMiMo m-a-p skt KRAFTON IndexTeam robbyant reflection LiquidAI Cloudflare perplexity-ai StrandsAgents RekaAI JetBrains jinaai fishaudio ropedia-ai Sqwish RecursiveSI ricursiveAI Nanbeige maya-research Hcompany desert-ant-labs Pika-Labs krea kyutai upstage salesforce-sovereign-intelligence sarvamai soketlabs meituan-longcat MeituanRobotics thinkingmachines SakanaAI pfnet hindsight-ai higurashi-ai runwayml ornith-ai mindlab-research Zyphra Reson8 deep-principle x-square-robot Dexmal Spirit-AI-robotics sand-ai amd bharatgenai prism-ml RadixArk llamaindex InfiX-ai GensPI BILGEM-AI kakaocorp grafanalabs krummholz-ai MuScriptor HorizonRobotics agibot-world LoyalAI qvac; do
   curl -s -A "Mozilla/5.0" "https://huggingface.co/api/models?author=$a&sort=createdAt&direction=-1&limit=8&expand[]=createdAt&expand[]=tags&expand[]=safetensors" \
