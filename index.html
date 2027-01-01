@@ -247,7 +247,7 @@ const D=[
 {n:"Sora 2",k:["video","audio:sfx"],d:"Sep 2025, app closed Apr 2026, API ends 24 Sep 2026",x:"Shut down as unsustainable; OpenAI left video with no successor",u:"https://openai.com/index/sora-2/"},
 {n:"Whisper",k:["audio:speech"],d:"Sep 2022, API removed Feb 2027",x:"Open weights speech-to-text; the deprecation is the hosted whisper-1 endpoint only, the weights stay public",u:"https://openai.com/index/whisper/",o:{l:"Apache 2.0",h:"https://huggingface.co/openai/whisper-large-v3",q:16,p:1.5}},
 {n:"TTS",k:["audio:speech"],d:"6 Nov 2023 →, API ends 6 Jan 2027",x:"Text-to-speech on the API",u:"https://platform.openai.com/docs/guides/text-to-speech"},
-{n:"Realtime voice",k:["audio:speech"],d:"2023 →, first-generation realtime models shut down Jan 2027",x:"Speech-to-speech in the Realtime API; gpt-realtime-2.1 and its mini tier are the surviving models, and the GPT-Live line is where the work moved",u:"https://platform.openai.com/docs/guides/realtime"},
+{n:"Realtime voice",k:["audio:speech"],d:"2023 →, first-generation realtime models shut down 20 Jan 2027",x:"Speech-to-speech in the Realtime API; gpt-realtime-2.1 and its mini tier are the surviving models, and the GPT-Live line is where the work moved",u:"https://platform.openai.com/docs/guides/realtime"},
 {n:"GPT-Realtime-2",k:["audio:speech"],d:"7 May 2026, API ends 1 Jun 2027",x:"Speech-to-speech for voice agents, with reasoning effort configurable from minimal to xhigh and a 128K context window against the first generation’s 32K",u:"https://developers.openai.com/api/docs/models/gpt-realtime-2"},
 {n:"GPT-Realtime-2.1 / GPT-Realtime-2.1 mini",k:["audio:speech"],d:"6 Jul 2026",x:"Update to GPT-Realtime-2: better recognition of letters and numbers, steadier handling of silence and noise, and finer interruption behaviour; mini is the distilled tier",u:"https://developers.openai.com/api/docs/models/gpt-realtime-2.1"},
 {n:"GPT-Live-1 / GPT-Live-1 mini",k:["audio:speech"],d:"Jul 2026 → API 10 Sep 2026, API ends 1 Jun 2027",x:"Full-duplex speech-to-speech that listens and talks at the same time, handing reasoning and tool calls to a paired frontier model; replaced ChatGPT's turn-based voice mode",u:"https://openai.com/index/introducing-gpt-live-1-in-the-api/"},
@@ -1704,7 +1704,9 @@ const D=[
 {c:"Semantic Router Labs",r:"International",f:"2026",n:"AMD-led",u:"https://vllm-sr.ai",m:[
 {n:"MOBIUS-1",k:["text:chat"],d:"24 Dec 2026",x:"Open decision model: up to 4,096 questions about one text, image, video or PDF answered in a single read, each with a calibrated probability and no text generated",u:"https://vllm-sr.ai/blog/mobius-1-0-one-read-every-decision/",o:{l:"Apache 2.0",h:"https://huggingface.co/vllm-sr/mobius-1",q:16,p:27}},
 {n:"MOBIUS-1 Flash",k:["text:chat"],d:"28 Dec 2026",x:"Loops the middle of its 32 layers twice before answering, so the smaller sibling of MOBIUS-1 decides in about 70 ms and still reports how confident it is",u:"https://vllm-sr.ai/blog/mobius-1-flash/",o:{l:"Apache 2.0",h:"https://huggingface.co/vllm-sr/mobius-1-flash",q:16,p:8}}]}
-];
+,
+{c:"WIZ.AI",r:"SG",f:"2019",n:"independent",u:"https://wiz.ai",m:[
+{n:"Unison",k:["audio:speech"],d:"announced 23 Dec 2026, pilot with selected customers in the Philippines",x:"End-to-end speech-to-speech for regulated-industry call centres: one model hears and replies in about 1.2 seconds, in Filipino, English and Taglish, on-premise",u:"https://wiz.ai/unison"}]}];
 
 // Every change the atlas has recorded: a model released, a model announced
 // before it shipped, a model retired. Two dates, and the difference is the
@@ -1719,6 +1721,7 @@ const D=[
 // Retirement; `n` names the version that changed, and `k`, `x` and `u` are
 // that model's tags, detail and link as they read at the time.
 const H=[
+{t:"announced",y:"2026-12-23",f:"2027-01-01",c:"WIZ.AI",n:"Unison",k:["audio:speech"],x:"End-to-end speech-to-speech for regulated-industry call centres: one model hears and replies in about 1.2 seconds, in Filipino, English and Taglish, on-premise",u:"https://wiz.ai/unison"},
 {t:"added",y:"2027-01-01",f:"2027-01-01",c:"Apodex",n:"Apodex Flash 1.0",k:["text:chat","text:code"],x:"Mixture-of-experts model trained from scratch for scientific research, 200B total with about 7B active per token, post-trained in executable research environments",u:"https://www.apodex.com/flash"},
 {t:"added",y:"2026-12-28",f:"2027-01-01",c:"Semantic Router Labs",n:"MOBIUS-1 Flash",k:["text:chat"],x:"Loops the middle of its 32 layers twice before answering, so the smaller sibling of MOBIUS-1 decides in about 70 ms and still reports how confident it is",u:"https://vllm-sr.ai/blog/mobius-1-flash/"},
 {t:"added",y:"2026-12-24",f:"2027-01-01",c:"Semantic Router Labs",n:"MOBIUS-1",k:["text:chat"],x:"Open decision model: up to 4,096 questions about one text, image, video or PDF answered in a single read, each with a calibrated probability and no text generated",u:"https://vllm-sr.ai/blog/mobius-1-0-one-read-every-decision/"},
