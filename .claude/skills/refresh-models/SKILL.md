@@ -202,7 +202,6 @@ changelog names the exact model ID with the exact date:
 - https://developers.deepgram.com/changelog
 - https://developers.heygen.com/changelog
 - https://docs.mistral.ai/getting-started/changelog/
-- https://docs.platform.pixverse.ai/changelog-2394996m0
 - https://www.assemblyai.com/changelog
 - https://murf.ai/api/docs/changelog
 - https://support.huaweicloud.com/wtsnew-cloudrobo/index.html
