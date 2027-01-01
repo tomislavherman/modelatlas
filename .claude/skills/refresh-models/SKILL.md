@@ -67,7 +67,7 @@ they make is in scope.
 - https://research.google/blog/
 - https://research.meta.ai/blog
 - https://about.fb.com/news/
-- https://grok.com/news
+- https://spacexsi.com/news
 - https://api-docs.deepseek.com/updates
 - https://qwen.ai/blog
 - https://ernie.baidu.com/blog
@@ -89,6 +89,7 @@ they make is in scope.
 - https://suno.com/blog
 - https://cognition.com/blog
 - https://reflection.ai/blog
+- https://river.ai/blog
 - https://thinkingmachines.ai/news
 - https://thinkingmachines.ai/blog/
 - https://celeris.ai/blog
@@ -249,7 +250,7 @@ for a in openai google microsoft facebook meta-models apodex ibm-granite nvidia 
   allenai openeurollm MiniMaxAI Motif-Technologies Qwen FunAudioLLM OpenMOSS-Team tencent GrayShine sensenova ACERobotics ByteDance-Seed zai-org inclusionAI Edge0 \
   stepfun-ai ACE-Music internlm deepseek-ai XingChen-AGI moonshotai IFM inception42 NoizAI CohereLabs Aleph-Alpha openbmb \
   bosonai adventists-ai Skywork InternRobotics gradium apple baselabs LightOriginsHQ PramaLLC poolside LumiOpen ServiceNow-AI \
-  Agnes-AI XiaomiRobotics XiaomiMiMo m-a-p skt KRAFTON IndexTeam robbyant reflection LiquidAI Cloudflare perplexity-ai StrandsAgents RekaAI JetBrains jinaai fishaudio ropedia-ai Sqwish RecursiveSI ricursiveAI Nanbeige maya-research Hcompany desert-ant-labs Pika-Labs krea kyutai upstage salesforce-sovereign-intelligence sarvamai soketlabs meituan-longcat MeituanRobotics thinkingmachines SakanaAI pfnet hindsight-ai higurashi-ai runwayml ornith-ai mindlab-research Zyphra Reson8 deep-principle x-square-robot Dexmal Spirit-AI-robotics sand-ai amd bharatgenai prism-ml RadixArk llamaindex InfiX-ai GensPI BILGEM-AI kakaocorp grafanalabs krummholz-ai MuScriptor HorizonRobotics agibot-world LoyalAI qvac llm-jp vllm-sr; do
+  Agnes-AI XiaomiRobotics XiaomiMiMo m-a-p skt KRAFTON IndexTeam robbyant reflection riverai-org LiquidAI Cloudflare perplexity-ai StrandsAgents RekaAI JetBrains jinaai fishaudio ropedia-ai Sqwish RecursiveSI ricursiveAI Nanbeige maya-research Hcompany desert-ant-labs Pika-Labs krea kyutai upstage salesforce-sovereign-intelligence sarvamai soketlabs meituan-longcat MeituanRobotics thinkingmachines SakanaAI pfnet hindsight-ai higurashi-ai runwayml ornith-ai mindlab-research Zyphra Reson8 deep-principle x-square-robot Dexmal Spirit-AI-robotics sand-ai amd bharatgenai prism-ml RadixArk llamaindex InfiX-ai GensPI BILGEM-AI kakaocorp grafanalabs krummholz-ai MuScriptor HorizonRobotics agibot-world LoyalAI qvac llm-jp vllm-sr; do
   curl -s -A "Mozilla/5.0" "https://huggingface.co/api/models?author=$a&sort=createdAt&direction=-1&limit=8&expand[]=createdAt&expand[]=tags&expand[]=safetensors" \
   | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{for(const m of JSON.parse(s))console.log(m.id,m.createdAt.slice(0,10),(m.tags||[]).filter(t=>t.startsWith("license:")).join(",")||"-",m.safetensors?.total?(m.safetensors.total/1e9).toFixed(1)+"B":"-")})'
 done
