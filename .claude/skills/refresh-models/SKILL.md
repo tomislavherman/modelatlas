@@ -110,7 +110,6 @@ they make is in scope.
 - https://blog.higurashi.ai/
 - https://desertant.com/blog/
 - https://www.microsoft.com/en-us/research/blog/
-- https://www.recraft.ai/blog
 - https://blog.cloudflare.com/
 - https://mistral.ai/news
 - https://developer.nvidia.com/blog/
@@ -132,6 +131,7 @@ they make is in scope.
 - https://hark.com/articles
 - https://cactuscompute.com/blog
 - https://www.liquid.ai/news
+- https://vllm-sr.ai/blog/
 - https://strandsagents.com/blog/
 - https://community.perplexity.ai/c/announcements
 - https://ltx.io/release-notes
